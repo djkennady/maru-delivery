@@ -35,14 +35,14 @@ vi.mock("@/lib/telegram", () => ({
   notifyAdminsAboutOrder: telegram.notifyAdminsAboutOrder,
 }));
 
-/** Fixed Moscow evening — outside 11:30–13:30 happy hours (20%). */
+/** Fixed Moscow daytime within pickup hours. */
 const OUTSIDE_HAPPY_HOURS = new Date(Date.UTC(2026, 5, 15, 15, 0, 0)); // 18:00 MSK
 
 function catalogQuote() {
   const product = DEFAULT_MENU.products.find((item) => item.id === "americano");
   if (!product) throw new Error("americano missing");
   const unit = getProductPrice(product, { size: "m", milk: "regular" });
-  return { unit, total: unit - getPickupDiscount(unit, OUTSIDE_HAPPY_HOURS) };
+  return { unit, total: unit - getPickupDiscount(unit) };
 }
 
 function checkoutBody(amount: number, paymentMethod: "sbp" | "card") {

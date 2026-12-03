@@ -196,7 +196,6 @@ export function quoteCheckout(
             quantity: item.quantity,
             categoryId: catalog.get(item.productId)?.categoryId,
           })),
-          now,
         )
       : 0;
   const deliveryFee = 0;

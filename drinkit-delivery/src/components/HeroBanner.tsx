@@ -64,7 +64,7 @@ export function HeroBanner() {
                 </span>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-2 text-xs font-semibold backdrop-blur-md">
                   <Percent className="h-3.5 w-3.5" />
-                  Самовывоз −10%/−20% · кроме завтраков и бизнес-ланча
+                  Самовывоз −10% · кроме завтраков и бизнес-ланча
                 </span>
                 <Link
                   href="/menu"
