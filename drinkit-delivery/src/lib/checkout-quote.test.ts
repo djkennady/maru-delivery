@@ -6,7 +6,7 @@ import { getPickupDiscount } from "@/lib/fulfillment";
 import { getProductPrice } from "@/lib/pricing";
 
 const americano = DEFAULT_MENU.products.find((product) => product.id === "americano");
-/** Fixed Moscow evening — outside happy hours (20% window). */
+/** Fixed Moscow daytime within pickup hours. */
 const OUTSIDE_HAPPY_HOURS = new Date(Date.UTC(2026, 5, 15, 15, 0, 0)); // 18:00 MSK
 
 function orderPayload(overrides: Record<string, unknown> = {}) {
@@ -14,7 +14,7 @@ function orderPayload(overrides: Record<string, unknown> = {}) {
   const options = { size: "m" as const, milk: "regular" as const };
   const unitPrice = getProductPrice(americano, options);
   const subtotal = unitPrice;
-  const pickupDiscount = getPickupDiscount(subtotal, OUTSIDE_HAPPY_HOURS);
+  const pickupDiscount = getPickupDiscount(subtotal);
   const total = subtotal - pickupDiscount;
 
   return {
@@ -50,7 +50,7 @@ describe("quoteCheckout", () => {
       now: OUTSIDE_HAPPY_HOURS,
     });
     const expectedUnit = getProductPrice(americano, { size: "m", milk: "regular" });
-    const expectedDiscount = getPickupDiscount(expectedUnit, OUTSIDE_HAPPY_HOURS);
+    const expectedDiscount = getPickupDiscount(expectedUnit);
 
     expect(quoted.draft.items[0].unitPrice).toBe(expectedUnit);
     expect(quoted.draft.subtotal).toBe(expectedUnit);
@@ -64,7 +64,7 @@ describe("quoteCheckout", () => {
     if (!americano) throw new Error("americano missing from catalog");
     const options = { size: "l" as const, milk: "oat" as const };
     const unitPrice = getProductPrice(americano, options);
-    const total = unitPrice - getPickupDiscount(unitPrice, OUTSIDE_HAPPY_HOURS);
+    const total = unitPrice - getPickupDiscount(unitPrice);
     const quoted = quoteCheckout(
       orderPayload({
         amount: total,

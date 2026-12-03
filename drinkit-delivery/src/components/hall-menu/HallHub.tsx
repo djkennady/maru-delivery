@@ -96,11 +96,11 @@ export function HallHub() {
               С собой
             </span>
             <span className="font-serif mt-2 text-4xl leading-none">
-              Заказ −10%/−20%
+              Заказ −10%
             </span>
             <span className="mt-3 max-w-sm text-sm text-[#e7e5e4]">
-              Самовывоз в Алабуге ежедневно 8:00–18:30. −10%/−20%, кроме
-              завтраков и бизнес-ланча.
+              Самовывоз в Алабуге ежедневно 8:00–18:30. −10%, кроме завтраков и
+              бизнес-ланча.
             </span>
             <span className="mt-5 text-sm font-semibold text-white">
               Заказать онлайн →
