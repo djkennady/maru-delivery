@@ -172,3 +172,5 @@ src/
   lib/           — расчёт цен, rkeeper-каркас
   types/         — TypeScript-типы
 ```
+
+# deploy 2026-12-05T15:12:16Z
