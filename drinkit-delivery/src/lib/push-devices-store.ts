@@ -53,28 +53,28 @@ function normalizeToken(token: string): string {
 
 function normalizeDevices(value: unknown): PushDevice[] {
   if (!Array.isArray(value)) return [];
-  return value
-    .map((item) => {
-      if (!item || typeof item !== "object") return null;
-      const row = item as Record<string, unknown>;
-      const token = typeof row.token === "string" ? row.token.trim() : "";
-      if (!token) return null;
-      const phone =
-        typeof row.phone === "string" && row.phone.trim()
-          ? normalizeRuPhone(row.phone)
-          : undefined;
-      return {
-        token,
-        phone: phone || undefined,
-        platform:
-          typeof row.platform === "string" ? row.platform.trim() : undefined,
-        updatedAt:
-          typeof row.updatedAt === "string"
-            ? row.updatedAt
-            : new Date().toISOString(),
-      } satisfies PushDevice;
-    })
-    .filter((item): item is PushDevice => Boolean(item));
+  const devices: PushDevice[] = [];
+  for (const item of value) {
+    if (!item || typeof item !== "object") continue;
+    const row = item as Record<string, unknown>;
+    const token = typeof row.token === "string" ? row.token.trim() : "";
+    if (!token) continue;
+    const phone =
+      typeof row.phone === "string" && row.phone.trim()
+        ? normalizeRuPhone(row.phone)
+        : undefined;
+    devices.push({
+      token,
+      phone: phone || undefined,
+      platform:
+        typeof row.platform === "string" ? row.platform.trim() : undefined,
+      updatedAt:
+        typeof row.updatedAt === "string"
+          ? row.updatedAt
+          : new Date().toISOString(),
+    });
+  }
+  return devices;
 }
 
 async function readDevicesFromSupabase(): Promise<PushDevice[]> {
