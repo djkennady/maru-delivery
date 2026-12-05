@@ -81,6 +81,25 @@ export function UserProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!hydrated) return;
     localStorage.setItem(PROFILE_KEY, JSON.stringify(profile));
+    // Native iOS/Android shell listens for phone to attach Expo push tokens.
+    try {
+      const bridge = (
+        window as Window & {
+          ReactNativeWebView?: { postMessage: (message: string) => void };
+        }
+      ).ReactNativeWebView;
+      if (bridge && profile.phone.trim()) {
+        bridge.postMessage(
+          JSON.stringify({
+            type: "profile",
+            phone: profile.phone,
+            name: profile.name,
+          }),
+        );
+      }
+    } catch {
+      // ignore — browser / non-app clients
+    }
   }, [profile, hydrated]);
 
   useEffect(() => {

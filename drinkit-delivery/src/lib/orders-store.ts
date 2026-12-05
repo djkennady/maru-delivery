@@ -7,6 +7,7 @@ import {
 } from "@/lib/supabase-server";
 import { dataFile } from "@/lib/data-file";
 import { normalizeRuPhone } from "@/lib/phone";
+import { notifyCustomerOrderStatus } from "@/lib/push-notify";
 import type { NewOrderInput, OrderRecord, OrderStatus } from "@/types/user";
 
 function ordersFile(): string {
@@ -265,6 +266,8 @@ export async function updateOrderStatus(
   id: string,
   status: OrderStatus,
 ): Promise<OrderRecord | null> {
+  let updated: OrderRecord | null = null;
+
   if (isSupabaseEnabled()) {
     const supabase = getSupabaseServerClient();
     if (!supabase) return null;
@@ -281,7 +284,7 @@ export async function updateOrderStatus(
     }
     if (!data) return null;
 
-    return normalizeOrder({
+    updated = normalizeOrder({
       id: data.id,
       createdAt: data.created_at,
       name: data.name,
@@ -301,12 +304,23 @@ export async function updateOrderStatus(
       cardBrand: data.card_brand,
       paymentId: data.payment_id,
     });
+  } else {
+    const orders = await readOrders();
+    const index = orders.findIndex((order) => order.id === id);
+    if (index === -1) return null;
+    orders[index] = { ...orders[index], status };
+    await writeOrders(orders);
+    updated = orders[index];
   }
 
-  const orders = await readOrders();
-  const index = orders.findIndex((order) => order.id === id);
-  if (index === -1) return null;
-  orders[index] = { ...orders[index], status };
-  await writeOrders(orders);
-  return orders[index];
+  if (updated) {
+    void notifyCustomerOrderStatus(updated).catch((error) => {
+      console.error(
+        "[push] notify after status change failed",
+        error instanceof Error ? error.message : error,
+      );
+    });
+  }
+
+  return updated;
 }
