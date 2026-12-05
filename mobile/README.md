@@ -9,7 +9,7 @@ Expo-обёртка сайта самовывоза + пуш-уведомлен�
 - `mobile/` — Expo SDK 58 + WebView + `expo-notifications`
 - `POST /api/push/register` — сохраняет Expo push token (+ телефон из профиля)
 - при `updateOrderStatus` сервер шлёт пуш через Expo Push API
-- таблица `push_devices` в `drinkit-delivery/supabase/schema.sql`
+- токены хранятся в Supabase `app_state` (ключ `push_devices`) — отдельная таблица не нужна
 
 ## Перед TestFlight / App Store
 
@@ -21,13 +21,12 @@ Expo-обёртка сайта самовывоза + пуш-уведомлен�
    npx eas-cli@latest init
    ```
    Подставьте реальный `extra.eas.projectId` в `app.json` (EAS сделает это сам).
-3. Примените SQL из `supabase/schema.sql` (блок `push_devices`) в проде.
-4. Соберите:
+3. Соберите:
    ```bash
    npx eas-cli@latest build --platform ios --profile preview
    ```
    Для стора: `--profile production`, затем `eas submit`.
-5. На устройстве откройте приложение, разрешите уведомления, оформите/сохраните профиль с телефоном — токен привяжется к номеру.
+4. На устройстве откройте приложение, разрешите уведомления, оформите/сохраните профиль с телефоном — токен привяжется к номеру.
 
 ## Локальный запуск
 
