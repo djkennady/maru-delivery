@@ -41,8 +41,7 @@ describe("food photo assignments", () => {
     expect(getProductImage("steak-butcher")).toBe("");
     expect(getProductImage("steak-butcher", "https://images.pexels.com/x.jpg")).toBe("");
     expect(getProductImage("croissant-chocolate")).toBe("");
-    expect(getProductImage("scramble-chicken")).toBe("");
-    expect(getProductImage("porridge-rice")).toBe("");
+    expect(getProductImage("pasta-beef-missing-sku")).toBe("");
   });
 
   it("preserves admin uploads instead of wiping food/drink images", () => {
@@ -73,6 +72,15 @@ describe("food photo assignments", () => {
     );
     expect(getProductImage("porridge-oat")).toBe(
       "/hall-menu/dishes/studio/porridge-oat.webp",
+    );
+    expect(getProductImage("scramble-chicken")).toBe(
+      "/hall-menu/dishes/studio/scramble-chicken.webp",
+    );
+    expect(getProductImage("croissant-salmon-poached")).toBe(
+      "/hall-menu/dishes/studio/croissant-salmon-poached.webp",
+    );
+    expect(getProductImage("porridge-rice")).toBe(
+      "/hall-menu/dishes/studio/porridge-rice.webp",
     );
   });
 });
