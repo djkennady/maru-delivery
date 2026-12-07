@@ -41,7 +41,8 @@ describe("food photo assignments", () => {
     expect(getProductImage("steak-butcher")).toBe("");
     expect(getProductImage("steak-butcher", "https://images.pexels.com/x.jpg")).toBe("");
     expect(getProductImage("croissant-chocolate")).toBe("");
-    expect(getProductImage("fried-eggs-beefsteak")).toBe("");
+    expect(getProductImage("scramble-chicken")).toBe("");
+    expect(getProductImage("porridge-rice")).toBe("");
   });
 
   it("preserves admin uploads instead of wiping food/drink images", () => {
@@ -64,5 +65,14 @@ describe("food photo assignments", () => {
       "/hall-menu/dishes/0013.webp",
     );
     expect(getProductImage("shashlik-beef")).toBe("/hall-menu/dishes/0110.webp");
+    expect(getProductImage("fried-eggs-beefsteak")).toBe(
+      "/hall-menu/dishes/studio/fried-eggs-beefsteak.webp",
+    );
+    expect(getProductImage("shakshuka-poached")).toBe(
+      "/hall-menu/dishes/studio/shakshuka-poached.webp",
+    );
+    expect(getProductImage("porridge-oat")).toBe(
+      "/hall-menu/dishes/studio/porridge-oat.webp",
+    );
   });
 });

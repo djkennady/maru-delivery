@@ -34,7 +34,7 @@ export const heroThumbs = [
 const fallbackProductImage = pexels(302899);
 
 const categoryFallbacks: Record<string, string> = {
-  breakfast: pexels(1640777, 800),
+  breakfast: "/hall-menu/dishes/studio/fried-eggs-beefsteak.webp",
   "business-lunch": pexels(958545, 800),
   coffee: pexels(302899, 800),
   drinks: pexels(1417945, 800),
