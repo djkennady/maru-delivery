@@ -55,6 +55,16 @@ const HALL_FOOD_PHOTOS: Record<string, string> = {
 
 /** Owner studio pack — one frame, one product id (file stem = productId). */
 export const STUDIO_FOOD_PHOTOS: { productId: string; path: string }[] = [
+  { productId: "fried-eggs-beefsteak", path: studio("fried-eggs-beefsteak") },
+  { productId: "fried-eggs-sausages", path: studio("fried-eggs-sausages") },
+  { productId: "fried-eggs-light-salad", path: studio("fried-eggs-light-salad") },
+  { productId: "shakshuka-poached", path: studio("shakshuka-poached") },
+  { productId: "scramble-shrimp", path: studio("scramble-shrimp") },
+  { productId: "draniki-salmon-poached", path: studio("draniki-salmon-poached") },
+  { productId: "porridge-oat", path: studio("porridge-oat") },
+  { productId: "pancakes-salmon-poached", path: studio("pancakes-salmon-poached") },
+  { productId: "pancakes-ham-cheese", path: studio("pancakes-ham-cheese") },
+  { productId: "pancakes-mushrooms", path: studio("pancakes-mushrooms") },
   { productId: "business-combo-1", path: studio("business-combo-1") },
   { productId: "business-combo-2", path: studio("business-combo-2") },
   { productId: "business-combo-3", path: studio("business-combo-3") },
