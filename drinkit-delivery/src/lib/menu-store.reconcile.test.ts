@@ -3,6 +3,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { DEFAULT_MENU } from "@/data/menu-defaults";
+import { CURRENT_MENU_VERSION } from "@/lib/menu-store";
 
 describe("menu reconcile", () => {
   let dataDir = "";
@@ -24,7 +25,7 @@ describe("menu reconcile", () => {
   it("restores missing default products without wiping admin edits", async () => {
     const incomplete = {
       ...DEFAULT_MENU,
-      menuVersion: 14,
+      menuVersion: CURRENT_MENU_VERSION,
       products: DEFAULT_MENU.products
         .filter((product) => product.categoryId !== "business-lunch")
         .map((product) =>

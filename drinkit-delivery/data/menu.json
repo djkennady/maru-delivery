@@ -1,5 +1,5 @@
 {
-  "menuVersion": 14,
+  "menuVersion": 15,
   "categories": [
     {
       "id": "breakfast",
@@ -42,7 +42,8 @@
       "basePrice": 590,
       "group": "Завтраки",
       "tags": [
-        "hit"
+        "hit",
+        "new"
       ]
     },
     {
@@ -52,7 +53,10 @@
       "description": "Глазунья из 3 яиц, куриная колбаска, куриная ветчина, руккола, томаты черри, хашбраун, горчичный соус",
       "emoji": "🍳",
       "basePrice": 590,
-      "group": "Завтраки"
+      "group": "Завтраки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "fried-eggs-light-salad",
@@ -61,7 +65,10 @@
       "description": "Глазунья из 3 яиц, руккола, томаты черри, брынза, базиликовый соус",
       "emoji": "🍳",
       "basePrice": 330,
-      "group": "Завтраки"
+      "group": "Завтраки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "shakshuka-poached",
@@ -70,7 +77,10 @@
       "description": "Томатный соус, репчатый лук, болгарский перец, томаты, яйца пашот, петрушка, кинза, чиабатта",
       "emoji": "🍅",
       "basePrice": 410,
-      "group": "Завтраки"
+      "group": "Завтраки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "scramble-chicken",
@@ -79,7 +89,10 @@
       "description": "Скрэмбл из 3 яиц, руккола, огурцы, томаты черри, трюфельный соус, куриное филе, чиабатта",
       "emoji": "🍳",
       "basePrice": 490,
-      "group": "Завтраки"
+      "group": "Завтраки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "scramble-salmon",
@@ -90,7 +103,8 @@
       "basePrice": 590,
       "group": "Завтраки",
       "tags": [
-        "hit"
+        "hit",
+        "new"
       ]
     },
     {
@@ -100,7 +114,10 @@
       "description": "Скрэмбл из 3 яиц, руккола, огурцы, томаты черри, трюфельный соус, тигровые креветки, чиабатта",
       "emoji": "🍳",
       "basePrice": 590,
-      "group": "Завтраки"
+      "group": "Завтраки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "scramble-chicken-sausage",
@@ -109,7 +126,10 @@
       "description": "Скрэмбл из 3 яиц, руккола, огурцы, томаты черри, трюфельный соус, куриная колбаска, чиабатта",
       "emoji": "🍳",
       "basePrice": 450,
-      "group": "Завтраки"
+      "group": "Завтраки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "croissant-salmon-poached",
@@ -118,7 +138,10 @@
       "description": "Круассан, трюфельный соус, огурцы, слабосолёная сёмга, яйцо пашот, семена чиа",
       "emoji": "🥐",
       "basePrice": 390,
-      "group": "Завтраки"
+      "group": "Завтраки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "draniki-salmon-poached",
@@ -127,7 +150,10 @@
       "description": "Драники хашбраун, сметана, яйцо пашот, руккола, слабосолёная сёмга",
       "emoji": "🥔",
       "basePrice": 490,
-      "group": "Завтраки"
+      "group": "Завтраки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "porridge-rice",
@@ -136,7 +162,10 @@
       "description": "Джем в ассортименте",
       "emoji": "🥣",
       "basePrice": 250,
-      "group": "Каши"
+      "group": "Каши",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "porridge-oat",
@@ -145,7 +174,10 @@
       "description": "Джем в ассортименте",
       "emoji": "🥣",
       "basePrice": 250,
-      "group": "Каши"
+      "group": "Каши",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "pancakes-salmon-poached",
@@ -154,7 +186,10 @@
       "description": "",
       "emoji": "🥞",
       "basePrice": 390,
-      "group": "Блины"
+      "group": "Блины",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "pancakes-ham-cheese",
@@ -163,7 +198,10 @@
       "description": "",
       "emoji": "🥞",
       "basePrice": 350,
-      "group": "Блины"
+      "group": "Блины",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "pancakes-mushrooms",
@@ -172,7 +210,10 @@
       "description": "",
       "emoji": "🥞",
       "basePrice": 300,
-      "group": "Блины"
+      "group": "Блины",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "pancakes-jam",
@@ -181,7 +222,10 @@
       "description": "",
       "emoji": "🥞",
       "basePrice": 230,
-      "group": "Блины"
+      "group": "Блины",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "pancakes-nutella-banana",
@@ -190,7 +234,10 @@
       "description": "",
       "emoji": "🥞",
       "basePrice": 320,
-      "group": "Блины"
+      "group": "Блины",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "business-combo-1",
