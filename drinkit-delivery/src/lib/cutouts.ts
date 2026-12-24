@@ -10,8 +10,6 @@ const CUTOUT_IDS = new Set([
   "filter-coffee",
   "honey-cake",
   "iced-latte",
-  "matcha-latte",
-  "pistachio-latte",
   "roll-hot-caesar",
   "salad-caesar-chicken",
   "salmon-grill",

@@ -37,11 +37,8 @@ describe("drink photo assignments", () => {
     expect(getProductImage("iced-latte", "https://images.pexels.com/x.jpg")).toBe(
       "/hall-menu/drinks/0127.webp",
     );
-    expect(getProductImage("raf-vanilla", "https://images.pexels.com/x.jpg")).toBe(
-      "/hall-menu/drinks/0128.webp",
-    );
-    expect(getProductImage("smoothie-tropical", "https://images.pexels.com/x.jpg")).toBe(
-      "/hall-menu/drinks/0160.webp",
+    expect(getProductImage("espresso-tonic", "https://images.pexels.com/x.jpg")).toBe(
+      "/hall-menu/drinks/0146.webp",
     );
     expect(getProductImage("filter-coffee", "https://images.pexels.com/x.jpg")).toBe(
       "/hall-menu/drinks/filter-coffee.webp",
@@ -54,14 +51,10 @@ describe("drink photo assignments", () => {
     expect(getProductImage("cappuccino")).toBe("/hall-menu/drinks/cappuccino.webp");
     expect(getProductImage("latte")).toBe("/hall-menu/drinks/latte.webp");
     expect(getProductImage("flat-white")).toBe("/hall-menu/drinks/flat-white.webp");
-    expect(getProductImage("salted-caramel-latte")).toBe("");
-    expect(getProductImage("iced-pistachio-latte")).toBe("");
-    expect(getProductImage("hot-chocolate")).toBe("");
-    expect(getProductImage("cocoa-salted-caramel")).toBe("");
-    expect(getProductImage("cold-brew-tonic")).toBe("");
-    expect(getProductImage("cold-brew-classic")).toBe("");
-    expect(getProductImage("tea-apple-cinnamon")).toBe("");
-    expect(getProductImage("tea-peach-jasmine")).toBe("");
+    expect(getProductImage("cappuccino-maple")).toBe("");
+    expect(getProductImage("raf-raspberry")).toBe("");
+    expect(getProductImage("cocoa-oreo")).toBe("");
+    expect(getProductImage("lemonade-tarragon")).toBe("");
     expect(getProductImage("tea-assam")).toBe("");
     expect(getProductImage("fresh-orange")).toBe("");
   });
@@ -92,11 +85,10 @@ describe("drink photo assignments", () => {
 
   it("leaves unfinished hall drinks without photos", () => {
     const emptyExpected = new Set([
-      "Латте солёная карамель",
-      "Клубничная матча",
-      "Колд брю классический",
-      "Колд брю тоник",
-      "Айс фисташковый латте",
+      "Капучино Пряный клён",
+      "Латте Клубничный баунти",
+      "Малиновый раф",
+      "Раф с урбечом",
       "Ассам",
       "Сенча",
       "Молочный",
@@ -105,15 +97,15 @@ describe("drink photo assignments", () => {
       "Татарский",
       "Ройбуш",
       "Алтайский",
-      "Яблоко · Корица · Ваниль",
-      "Апельсиновый фреш",
-      "Грейпфрутовый фреш",
-      "Апельсин · Морковь",
-      "Какао солёная карамель",
-      "Горячий шоколад",
-      "Вода с газом / без газа",
-      "Cola Zero",
-      "Тоник",
+      "Апельсин",
+      "Ананас",
+      "Яблоко",
+      "Апельсин-грейпфрут",
+      "Какао с сырной пенкой",
+      "Орео",
+      "Вода",
+      "Газированные напитки",
+      "Red Bull",
     ]);
 
     const missing = HALL_SECTIONS.filter((section) => section.kind === "drinks")
@@ -126,14 +118,5 @@ describe("drink photo assignments", () => {
     for (const name of emptyExpected) {
       expect(missing, name).toContain(name);
     }
-
-    // Author-tea «Персик · Жасмин» has no dedicated tea frame (summer drink keeps 0166).
-    const authorPeach = HALL_SECTIONS.find((section) => section.id === "author-tea")
-      ?.items.find((item) => item.name === "Персик · Жасмин");
-    expect(authorPeach?.photo).toBeUndefined();
-
-    const summerPeach = HALL_SECTIONS.find((section) => section.id === "summer")
-      ?.items.find((item) => item.name === "Персик · Жасмин");
-    expect(summerPeach?.photo).toBe("/hall-menu/drinks/0166.webp");
   });
 });

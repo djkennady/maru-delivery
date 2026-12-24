@@ -15,7 +15,7 @@ export const GIFT_PRODUCT_MAP: Record<string, string> = {
   cookie: "cookie",
   croissant: "croissant",
   dessert: "cheesecake",
-  "coffee-premium": "raf-vanilla",
+  "coffee-premium": "raf-raspberry",
 };
 
 const NOTE_ONLY_GIFTS = new Set(["syrup"]);

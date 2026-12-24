@@ -165,6 +165,7 @@ describe("quoteCheckout", () => {
           },
         }),
         DEFAULT_MENU,
+        { now: OUTSIDE_HAPPY_HOURS },
       ),
     ).toThrow(/Unknown product/);
 
@@ -188,6 +189,7 @@ describe("quoteCheckout", () => {
           },
         }),
         DEFAULT_MENU,
+        { now: OUTSIDE_HAPPY_HOURS },
       ),
     ).toThrow(/Invalid quantity/);
   });

@@ -1,5 +1,5 @@
 {
-  "menuVersion": 15,
+  "menuVersion": 16,
   "categories": [
     {
       "id": "breakfast",
@@ -369,13 +369,39 @@
       "group": "Сэндвичи и круассаны сладкие"
     },
     {
+      "id": "espresso",
+      "categoryId": "coffee",
+      "name": "Эспрессо",
+      "description": "40 мл",
+      "emoji": "☕",
+      "basePrice": 180,
+      "group": "Классический кофе",
+      "imageUrl": "/hall-menu/drinks/espresso.webp"
+    },
+    {
+      "id": "filter-coffee",
+      "categoryId": "coffee",
+      "name": "Фильтр-кофе",
+      "description": "",
+      "emoji": "☕",
+      "basePrice": 230,
+      "imageUrl": "/hall-menu/drinks/filter-coffee.webp",
+      "group": "Классический кофе",
+      "sizes": {
+        "s": 180,
+        "m": 230,
+        "l": 280
+      },
+      "customizable": true
+    },
+    {
       "id": "americano",
       "categoryId": "coffee",
       "name": "Американо",
       "description": "",
       "emoji": "☕",
       "basePrice": 230,
-      "group": "Чёрный кофе",
+      "group": "Классический кофе",
       "sizes": {
         "s": 180,
         "m": 230,
@@ -388,39 +414,13 @@
       "imageUrl": "/hall-menu/drinks/americano.webp"
     },
     {
-      "id": "filter-coffee",
-      "categoryId": "coffee",
-      "name": "Фильтр-кофе",
-      "description": "",
-      "emoji": "☕",
-      "basePrice": 230,
-      "imageUrl": "/hall-menu/drinks/filter-coffee.webp",
-      "group": "Чёрный кофе",
-      "sizes": {
-        "s": 180,
-        "m": 230,
-        "l": 280
-      },
-      "customizable": true
-    },
-    {
-      "id": "espresso",
-      "categoryId": "coffee",
-      "name": "Эспрессо",
-      "description": "",
-      "emoji": "☕",
-      "basePrice": 180,
-      "group": "Чёрный кофе",
-      "imageUrl": "/hall-menu/drinks/espresso.webp"
-    },
-    {
       "id": "cappuccino",
       "categoryId": "coffee",
       "name": "Капучино",
       "description": "",
       "emoji": "☕",
       "basePrice": 270,
-      "group": "Кофе с молоком",
+      "group": "Классический кофе",
       "sizes": {
         "s": 220,
         "m": 270,
@@ -439,7 +439,7 @@
       "description": "",
       "emoji": "☕",
       "basePrice": 270,
-      "group": "Кофе с молоком",
+      "group": "Классический кофе",
       "sizes": {
         "s": 220,
         "m": 270,
@@ -452,21 +452,20 @@
       "id": "flat-white",
       "categoryId": "coffee",
       "name": "Флэт уайт",
-      "description": "",
+      "description": "200 мл",
       "emoji": "☕",
       "basePrice": 250,
-      "group": "Кофе с молоком",
+      "group": "Классический кофе",
       "customizable": true,
       "imageUrl": "/hall-menu/drinks/flat-white.webp"
     },
     {
-      "id": "spanish-latte",
-      "categoryId": "coffee",
-      "name": "Испанский латте",
-      "description": "",
+      "description": "Эспрессо, молоко, кленовый сироп, корица молотая, имбирь молотый",
       "emoji": "☕",
+      "id": "cappuccino-maple",
+      "categoryId": "coffee",
+      "name": "Капучино Пряный клён",
       "basePrice": 370,
-      "imageUrl": "/hall-menu/drinks/0132.webp",
       "group": "Фирменный кофе",
       "sizes": {
         "s": 320,
@@ -479,67 +478,12 @@
       ]
     },
     {
-      "id": "pistachio-latte",
-      "categoryId": "coffee",
-      "name": "Фисташковый латте",
-      "description": "",
+      "description": "Эспрессо, молоко, молоко кокосовое, клубничный сироп, клубничная пена",
       "emoji": "☕",
+      "id": "latte-strawberry-bounty",
+      "categoryId": "coffee",
+      "name": "Латте Клубничный баунти",
       "basePrice": 400,
-      "imageUrl": "/hall-menu/drinks/0142.webp",
-      "group": "Фирменный кофе",
-      "sizes": {
-        "s": 350,
-        "m": 400,
-        "l": 450
-      },
-      "customizable": true,
-      "tags": [
-        "hit",
-        "new"
-      ]
-    },
-    {
-      "id": "salted-caramel-latte",
-      "categoryId": "coffee",
-      "name": "Латте солёная карамель",
-      "description": "",
-      "emoji": "☕",
-      "basePrice": 370,
-      "group": "Фирменный кофе",
-      "sizes": {
-        "s": 320,
-        "m": 370,
-        "l": 420
-      },
-      "customizable": true
-    },
-    {
-      "id": "raf-vanilla",
-      "categoryId": "coffee",
-      "name": "Раф ваниль",
-      "description": "",
-      "emoji": "☕",
-      "basePrice": 370,
-      "imageUrl": "/hall-menu/drinks/0128.webp",
-      "group": "Фирменный кофе",
-      "sizes": {
-        "s": 320,
-        "m": 370,
-        "l": 420
-      },
-      "customizable": true,
-      "tags": [
-        "hit"
-      ]
-    },
-    {
-      "id": "raf-chak-chak",
-      "categoryId": "coffee",
-      "name": "Раф чак-чак",
-      "description": "",
-      "emoji": "☕",
-      "basePrice": 400,
-      "imageUrl": "/hall-menu/drinks/0130.webp",
       "group": "Фирменный кофе",
       "sizes": {
         "s": 350,
@@ -552,107 +496,189 @@
       ]
     },
     {
-      "id": "matcha-latte",
+      "description": "Эспрессо, молоко, сливки 33%, сироп малиновый",
+      "emoji": "☕",
+      "id": "raf-raspberry",
+      "categoryId": "coffee",
+      "name": "Малиновый раф",
+      "basePrice": 400,
+      "group": "Фирменный кофе",
+      "sizes": {
+        "s": 350,
+        "m": 400,
+        "l": 450
+      },
+      "customizable": true,
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "description": "Эспрессо, молоко, сливки 33%, паста урбеч",
+      "emoji": "☕",
+      "id": "raf-urbech",
+      "categoryId": "coffee",
+      "name": "Раф с урбечом",
+      "basePrice": 400,
+      "group": "Фирменный кофе",
+      "sizes": {
+        "s": 350,
+        "m": 400,
+        "l": 450
+      },
+      "customizable": true,
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "description": "Сироп дыня, пюре манго, сок лимон, Спрайт",
+      "emoji": "🥤",
       "categoryId": "drinks",
-      "name": "Матча латте",
-      "description": "",
-      "emoji": "🍵",
+      "id": "lemonade-melon-mango",
+      "name": "Дыня-манго",
       "basePrice": 420,
-      "imageUrl": "/hall-menu/drinks/0144.webp",
-      "group": "Матча",
+      "group": "Лимонады",
       "sizes": {
         "m": 420,
-        "l": 480
+        "l": 690
       },
-      "customizable": true,
-      "tags": [
-        "hit"
-      ]
-    },
-    {
-      "id": "strawberry-matcha",
-      "categoryId": "drinks",
-      "name": "Клубничная матча",
-      "description": "",
-      "emoji": "🍓",
-      "basePrice": 470,
-      "group": "Матча",
-      "sizes": {
-        "m": 470,
-        "l": 530
-      },
-      "customizable": true,
       "tags": [
         "new"
       ]
     },
     {
-      "id": "cold-brew-classic",
+      "description": "Сок персик, сироп вишня, сок лимон, Спрайт",
+      "emoji": "🥤",
       "categoryId": "drinks",
-      "name": "Колд брю классический",
-      "description": "",
-      "emoji": "🧊",
-      "basePrice": 320,
-      "group": "Колд брю",
-      "sizes": {
-        "m": 320,
-        "l": 370
-      }
-    },
-    {
-      "id": "cold-brew-orange",
-      "categoryId": "drinks",
-      "name": "Колд брю апельсин",
-      "description": "",
-      "emoji": "🧊",
+      "id": "lemonade-peach-cherry",
+      "name": "Персик-вишня",
       "basePrice": 390,
-      "imageUrl": "/hall-menu/drinks/0148.webp",
-      "group": "Колд брю",
+      "group": "Лимонады",
       "sizes": {
         "m": 390,
-        "l": 440
-      }
+        "l": 660
+      },
+      "tags": [
+        "new"
+      ]
     },
     {
-      "id": "cold-brew-mango",
+      "description": "Сироп тархун, сироп малина, мята, сок лимон",
+      "emoji": "🥤",
       "categoryId": "drinks",
-      "name": "Колд брю манго",
-      "description": "",
-      "emoji": "🧊",
-      "basePrice": 410,
-      "imageUrl": "/hall-menu/drinks/0170.webp",
-      "group": "Колд брю",
-      "sizes": {
-        "m": 410,
-        "l": 460
-      }
-    },
-    {
-      "id": "cold-brew-tonic",
-      "categoryId": "drinks",
-      "name": "Колд брю тоник",
-      "description": "",
-      "emoji": "🧊",
+      "id": "lemonade-tarragon",
+      "name": "Тархун",
       "basePrice": 390,
-      "group": "Колд брю",
+      "group": "Лимонады",
       "sizes": {
         "m": 390,
-        "l": 440
-      }
+        "l": 660
+      },
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "description": "Сироп розы, пюре черника, сок лимон, Спрайт",
+      "emoji": "🥤",
+      "categoryId": "drinks",
+      "id": "lemonade-berry-rose",
+      "name": "Ягодная роза",
+      "basePrice": 420,
+      "group": "Лимонады",
+      "sizes": {
+        "m": 420,
+        "l": 690
+      },
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "description": "Персик, банан, молоко, греческий йогурт, мёд, корица · 450 мл",
+      "emoji": "🥤",
+      "categoryId": "drinks",
+      "id": "smoothie-peach-cream",
+      "name": "Сливочный персик",
+      "basePrice": 490,
+      "group": "Смузи",
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "description": "Малина, молоко кокосовое, сироп кокос, пюре малина · 450 мл",
+      "emoji": "🥤",
+      "categoryId": "drinks",
+      "id": "smoothie-raspberry",
+      "name": "Нежная малина",
+      "basePrice": 490,
+      "group": "Смузи",
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "description": "Апельсин, шпинат, сок лимон, яблоко, сок яблочный · 450 мл",
+      "emoji": "🥤",
+      "categoryId": "drinks",
+      "id": "smoothie-apple-fresh",
+      "name": "Яблочная свежесть",
+      "basePrice": 490,
+      "group": "Смузи",
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "description": "Молоко, мороженое, сгущёнка, корица, взбитые сливки · 450 мл",
+      "emoji": "🥤",
+      "categoryId": "drinks",
+      "id": "milkshake-condensed-cinnamon",
+      "name": "Сгущёнка-корица",
+      "basePrice": 490,
+      "group": "Милкшейки",
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "description": "Молоко, арахис, мороженое, сироп карамель, взбитые сливки · 450 мл",
+      "emoji": "🥤",
+      "categoryId": "drinks",
+      "id": "milkshake-snickers",
+      "name": "Сникерс",
+      "basePrice": 520,
+      "group": "Милкшейки",
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "description": "Молоко, сливки 33%, банан, мороженое, сироп клубничный, сок персиковый · 450 мл",
+      "emoji": "🥤",
+      "categoryId": "drinks",
+      "id": "milkshake-strawberry-banana",
+      "name": "Клубника-банан",
+      "basePrice": 490,
+      "group": "Милкшейки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "iced-latte",
       "categoryId": "drinks",
-      "name": "Айс латте",
-      "description": "",
+      "name": "Айс-латте",
+      "description": "Эспрессо, молоко",
       "emoji": "🧊",
       "basePrice": 300,
       "imageUrl": "/hall-menu/drinks/0127.webp",
       "group": "Айс-кофе",
       "sizes": {
-        "s": 260,
         "m": 300,
-        "l": 340
+        "l": 350
       },
       "customizable": true,
       "tags": [
@@ -660,63 +686,31 @@
       ]
     },
     {
-      "id": "iced-spanish-latte",
+      "id": "espresso-tonic",
       "categoryId": "drinks",
-      "name": "Айс испанский латте",
-      "description": "",
+      "name": "Эспрессо-тоник",
+      "description": "Тоник, эспрессо",
       "emoji": "🧊",
       "basePrice": 320,
-      "imageUrl": "/hall-menu/drinks/0134.webp",
+      "imageUrl": "/hall-menu/drinks/0146.webp",
       "group": "Айс-кофе",
       "sizes": {
         "m": 320,
         "l": 370
-      },
-      "customizable": true
-    },
-    {
-      "id": "iced-pistachio-latte",
-      "categoryId": "drinks",
-      "name": "Айс фисташковый латте",
-      "description": "",
-      "emoji": "🧊",
-      "basePrice": 400,
-      "group": "Айс-кофе",
-      "sizes": {
-        "s": 350,
-        "m": 400,
-        "l": 450
-      },
-      "customizable": true
-    },
-    {
-      "id": "espresso-tonic",
-      "categoryId": "drinks",
-      "name": "Эспрессо-тоник",
-      "description": "",
-      "emoji": "🧊",
-      "basePrice": 300,
-      "imageUrl": "/hall-menu/drinks/0146.webp",
-      "group": "Айс-кофе",
-      "sizes": {
-        "s": 260,
-        "m": 300,
-        "l": 340
       }
     },
     {
       "id": "bumble",
       "categoryId": "drinks",
-      "name": "Бамбл",
-      "description": "Эспрессо на апельсиновом соке со льдом",
+      "name": "Бамбл-кофе",
+      "description": "Сок апельсиновый, эспрессо, сироп карамельный",
       "emoji": "🍊",
-      "basePrice": 390,
+      "basePrice": 330,
       "imageUrl": "/hall-menu/drinks/bumble.webp",
       "group": "Айс-кофе",
       "sizes": {
-        "s": 320,
-        "m": 390,
-        "l": 440
+        "m": 330,
+        "l": 380
       },
       "tags": [
         "hit",
@@ -724,320 +718,751 @@
       ]
     },
     {
-      "id": "berry-garden",
+      "description": "Эспрессо, молоко, кокосовое молоко, сироп шоколадный, какао, взбитые сливки",
+      "emoji": "🧊",
       "categoryId": "drinks",
-      "name": "Ягодный сад",
-      "description": "",
-      "emoji": "🫐",
-      "basePrice": 420,
-      "imageUrl": "/hall-menu/drinks/0168.webp",
-      "group": "Летние напитки",
+      "id": "iced-latte-coconut-chocolate",
+      "name": "Айс-латте Кокос-шоколад",
+      "basePrice": 400,
+      "group": "Айс-кофе",
+      "sizes": {
+        "m": 400,
+        "l": 450
+      },
+      "customizable": true,
       "tags": [
         "new"
       ]
     },
     {
-      "id": "peach-jasmine-drink",
+      "description": "Эспрессо, молоко, паста урбеч",
+      "emoji": "🧊",
       "categoryId": "drinks",
-      "name": "Персик жасмин",
-      "description": "",
-      "emoji": "🍑",
-      "basePrice": 440,
-      "imageUrl": "/hall-menu/drinks/0166.webp",
-      "group": "Летние напитки"
-    },
-    {
-      "id": "cucumber-lime",
-      "categoryId": "drinks",
-      "name": "Огурец лайм",
-      "description": "",
-      "emoji": "🥒",
-      "basePrice": 390,
-      "imageUrl": "/hall-menu/drinks/0172.webp",
-      "group": "Летние напитки"
-    },
-    {
-      "id": "smoothie-green",
-      "categoryId": "drinks",
-      "name": "Зелёная энергия",
-      "description": "",
-      "emoji": "🥤",
-      "basePrice": 490,
-      "imageUrl": "/hall-menu/drinks/0150.webp",
-      "group": "Смузи"
-    },
-    {
-      "id": "smoothie-tropical",
-      "categoryId": "drinks",
-      "name": "Тропическое солнце",
-      "description": "",
-      "emoji": "🥤",
-      "basePrice": 520,
-      "imageUrl": "/hall-menu/drinks/0160.webp",
-      "group": "Смузи",
+      "id": "iced-latte-urbech",
+      "name": "Айс-латте с урбечом",
+      "basePrice": 400,
+      "group": "Айс-кофе",
+      "sizes": {
+        "m": 400,
+        "l": 450
+      },
+      "customizable": true,
       "tags": [
-        "hit"
+        "new"
       ]
     },
     {
-      "id": "smoothie-berry",
+      "description": "Эспрессо, молоко, паста из фиников",
+      "emoji": "🧊",
       "categoryId": "drinks",
-      "name": "Ягодный заряд",
-      "description": "",
-      "emoji": "🥤",
-      "basePrice": 510,
-      "imageUrl": "/hall-menu/drinks/0152.webp",
-      "group": "Смузи"
+      "id": "iced-latte-dates",
+      "name": "Айс-латте с финиками",
+      "basePrice": 400,
+      "group": "Айс-кофе",
+      "sizes": {
+        "m": 400,
+        "l": 450
+      },
+      "customizable": true,
+      "tags": [
+        "new"
+      ]
     },
     {
-      "id": "tea-peach-jasmine",
+      "description": "Эспрессо, молоко, пюре банановое, сироп карамельный",
+      "emoji": "🧊",
       "categoryId": "drinks",
-      "name": "Чай персик жасмин",
-      "description": "",
-      "emoji": "🫖",
-      "basePrice": 620,
-      "group": "Авторские чаи"
+      "id": "iced-latte-banana-caramel",
+      "name": "Айс-латте Банан-карамель",
+      "basePrice": 400,
+      "group": "Айс-кофе",
+      "sizes": {
+        "m": 400,
+        "l": 450
+      },
+      "customizable": true,
+      "tags": [
+        "new"
+      ]
     },
     {
-      "id": "tea-sea-buckthorn",
+      "description": "Молоко, какао Несквик, сырная пенка, крошка шоколадная",
+      "emoji": "🍫",
       "categoryId": "drinks",
-      "name": "Чай облепиха апельсин",
-      "description": "",
-      "emoji": "🫖",
-      "basePrice": 650,
-      "imageUrl": "/hall-menu/drinks/0156.webp",
-      "group": "Авторские чаи"
+      "id": "cocoa-cheese-foam",
+      "name": "Какао с сырной пенкой",
+      "basePrice": 350,
+      "group": "Горячий шоколад",
+      "sizes": {
+        "s": 250,
+        "m": 350,
+        "l": 430
+      },
+      "tags": [
+        "new"
+      ]
     },
     {
-      "id": "tea-raspberry-mint",
+      "description": "Молоко, какао Несквик, топпинг шоколадный, Орео, шоколадная пенка",
+      "emoji": "🍫",
       "categoryId": "drinks",
-      "name": "Чай малина мята",
-      "description": "",
-      "emoji": "🫖",
-      "basePrice": 620,
-      "imageUrl": "/hall-menu/drinks/0154.webp",
-      "group": "Авторские чаи"
+      "id": "cocoa-oreo",
+      "name": "Орео",
+      "basePrice": 360,
+      "group": "Горячий шоколад",
+      "sizes": {
+        "s": 260,
+        "m": 360,
+        "l": 440
+      },
+      "tags": [
+        "new"
+      ]
     },
     {
-      "id": "tea-ginger-lime",
+      "description": "Вишня, пюре малиновое, апельсин, корица, чай Ассам, сироп малиновый",
+      "emoji": "🍵",
       "categoryId": "drinks",
-      "name": "Чай имбирь лайм мёд",
-      "description": "",
-      "emoji": "🫖",
-      "basePrice": 620,
-      "imageUrl": "/hall-menu/drinks/0158.webp",
-      "group": "Авторские чаи"
+      "id": "tea-warm-sunset",
+      "name": "Тёплый закат",
+      "basePrice": 420,
+      "group": "Авторские чаи",
+      "sizes": {
+        "m": 420,
+        "l": 650
+      },
+      "tags": [
+        "new"
+      ]
     },
     {
-      "id": "tea-apple-cinnamon",
+      "description": "Чай Сенча, манговое пюре, малина, манговый сироп",
+      "emoji": "🍵",
       "categoryId": "drinks",
-      "name": "Чай яблоко корица ваниль",
-      "description": "",
+      "id": "tea-mango",
+      "name": "Манговый чай",
+      "basePrice": 420,
+      "group": "Авторские чаи",
+      "sizes": {
+        "m": 420,
+        "l": 680
+      },
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "description": "Киви, сироп тархун, яблоко, чай Сенча",
+      "emoji": "🍵",
+      "categoryId": "drinks",
+      "id": "tea-tropical-breeze",
+      "name": "Тропический бриз",
+      "basePrice": 390,
+      "group": "Авторские чаи",
+      "sizes": {
+        "m": 390,
+        "l": 670
+      },
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "description": "Чай Сенча, черничное пюре, смородина, грейпфрут, мята, мёд",
+      "emoji": "🍵",
+      "categoryId": "drinks",
+      "id": "tea-blueberry",
+      "name": "Черничный чай",
+      "basePrice": 420,
+      "group": "Авторские чаи",
+      "sizes": {
+        "m": 420,
+        "l": 680
+      },
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "id": "tea-assam",
+      "categoryId": "drinks",
+      "name": "Ассам",
+      "description": "800 мл",
       "emoji": "🫖",
-      "basePrice": 620,
-      "group": "Авторские чаи"
+      "basePrice": 420,
+      "group": "Классические чаи"
+    },
+    {
+      "id": "tea-sencha",
+      "categoryId": "drinks",
+      "name": "Сенча",
+      "description": "800 мл",
+      "emoji": "🫖",
+      "basePrice": 420,
+      "group": "Классические чаи"
+    },
+    {
+      "id": "tea-milk",
+      "categoryId": "drinks",
+      "name": "Молочный",
+      "description": "800 мл",
+      "emoji": "🫖",
+      "basePrice": 420,
+      "group": "Классические чаи"
+    },
+    {
+      "id": "tea-earl-grey",
+      "categoryId": "drinks",
+      "name": "Эрл Грей",
+      "description": "800 мл",
+      "emoji": "🫖",
+      "basePrice": 420,
+      "group": "Классические чаи"
+    },
+    {
+      "id": "tea-jasmine",
+      "categoryId": "drinks",
+      "name": "Жасмин",
+      "description": "800 мл",
+      "emoji": "🫖",
+      "basePrice": 420,
+      "group": "Классические чаи"
+    },
+    {
+      "id": "tea-tatar",
+      "categoryId": "drinks",
+      "name": "Татарский",
+      "description": "800 мл",
+      "emoji": "🫖",
+      "basePrice": 420,
+      "group": "Классические чаи"
+    },
+    {
+      "id": "tea-rooibos",
+      "categoryId": "drinks",
+      "name": "Ройбуш",
+      "description": "800 мл",
+      "emoji": "🫖",
+      "basePrice": 420,
+      "group": "Классические чаи"
+    },
+    {
+      "id": "tea-altai",
+      "categoryId": "drinks",
+      "name": "Алтайский",
+      "description": "800 мл",
+      "emoji": "🫖",
+      "basePrice": 420,
+      "group": "Классические чаи"
     },
     {
       "id": "fresh-orange",
       "categoryId": "drinks",
-      "name": "Фреш апельсин",
-      "description": "",
+      "name": "Апельсин",
+      "description": "250 мл",
       "emoji": "🍊",
-      "basePrice": 490,
+      "basePrice": 280,
       "group": "Фреши"
     },
     {
-      "id": "fresh-grapefruit",
-      "categoryId": "drinks",
-      "name": "Фреш грейпфрут",
-      "description": "",
+      "description": "250 мл",
       "emoji": "🍊",
-      "basePrice": 520,
-      "group": "Фреши"
+      "categoryId": "drinks",
+      "id": "fresh-pineapple",
+      "name": "Ананас",
+      "basePrice": 280,
+      "group": "Фреши",
+      "tags": [
+        "new"
+      ]
     },
     {
-      "id": "fresh-orange-carrot",
+      "description": "250 мл",
+      "emoji": "🍎",
       "categoryId": "drinks",
-      "name": "Фреш апельсин морковь",
-      "description": "",
-      "emoji": "🥕",
-      "basePrice": 450,
-      "group": "Фреши"
+      "id": "fresh-apple",
+      "name": "Яблоко",
+      "basePrice": 280,
+      "group": "Фреши",
+      "tags": [
+        "new"
+      ]
     },
     {
-      "id": "milkshake-pistachio",
+      "description": "250 мл",
+      "emoji": "🍊",
       "categoryId": "drinks",
-      "name": "Милкшейк фисташковый",
-      "description": "",
-      "emoji": "🥤",
-      "basePrice": 520,
-      "imageUrl": "/hall-menu/drinks/0138.webp",
-      "group": "Милкшейки"
+      "id": "fresh-orange-grapefruit",
+      "name": "Апельсин-грейпфрут",
+      "basePrice": 280,
+      "group": "Фреши",
+      "tags": [
+        "new"
+      ]
     },
     {
-      "id": "milkshake-chocolate",
-      "categoryId": "drinks",
-      "name": "Милкшейк шоколадный",
-      "description": "",
-      "emoji": "🥤",
-      "basePrice": 490,
-      "imageUrl": "/hall-menu/drinks/0140.webp",
-      "group": "Милкшейки"
-    },
-    {
-      "id": "cocoa-classic",
-      "categoryId": "drinks",
-      "name": "Классическое какао",
-      "description": "",
+      "description": "Доп. шот · 40 мл",
       "emoji": "☕",
-      "basePrice": 360,
-      "imageUrl": "/hall-menu/drinks/0136.webp",
-      "group": "Какао"
+      "categoryId": "drinks",
+      "id": "addon-espresso",
+      "name": "Эспрессо",
+      "basePrice": 150,
+      "group": "Добавки"
     },
     {
-      "id": "cocoa-salted-caramel",
+      "description": "50 мл",
+      "emoji": "🧴",
       "categoryId": "drinks",
-      "name": "Какао солёная карамель",
-      "description": "",
-      "emoji": "☕",
-      "basePrice": 390,
-      "group": "Какао"
+      "id": "addon-syrup",
+      "name": "Сироп",
+      "basePrice": 50,
+      "group": "Добавки"
     },
     {
-      "id": "hot-chocolate",
+      "description": "50 мл",
+      "emoji": "🧴",
       "categoryId": "drinks",
-      "name": "Горячий шоколад",
-      "description": "",
-      "emoji": "🍫",
-      "basePrice": 430,
-      "group": "Какао"
+      "id": "addon-topping",
+      "name": "Топпинг",
+      "basePrice": 70,
+      "group": "Добавки"
+    },
+    {
+      "description": "50 мл",
+      "emoji": "🍯",
+      "categoryId": "drinks",
+      "id": "addon-honey",
+      "name": "Мёд",
+      "basePrice": 50,
+      "group": "Добавки"
+    },
+    {
+      "description": "10 г",
+      "emoji": "🌿",
+      "categoryId": "drinks",
+      "id": "addon-thyme",
+      "name": "Чабрец",
+      "basePrice": 30,
+      "group": "Добавки"
+    },
+    {
+      "description": "10 г",
+      "emoji": "🌿",
+      "categoryId": "drinks",
+      "id": "addon-mint",
+      "name": "Мята",
+      "basePrice": 30,
+      "group": "Добавки"
+    },
+    {
+      "description": "15 г",
+      "emoji": "🍋",
+      "categoryId": "drinks",
+      "id": "addon-lemon",
+      "name": "Лимон",
+      "basePrice": 50,
+      "group": "Добавки"
+    },
+    {
+      "description": "Банановое / кокосовое / миндальное · 150 мл",
+      "emoji": "🥛",
+      "categoryId": "drinks",
+      "id": "addon-alt-milk",
+      "name": "Альтернативное молоко",
+      "basePrice": 130,
+      "group": "Добавки"
+    },
+    {
+      "description": "150 мл",
+      "emoji": "🥛",
+      "categoryId": "drinks",
+      "id": "addon-lactose-free-milk",
+      "name": "Безлактозное молоко",
+      "basePrice": 130,
+      "group": "Добавки"
     },
     {
       "id": "mors",
       "categoryId": "drinks",
       "name": "Морс",
-      "description": "",
+      "description": "200 мл",
       "emoji": "🫐",
-      "basePrice": 220,
+      "basePrice": 180,
       "imageUrl": "/hall-menu/drinks/0164.webp",
-      "group": "Прохладительные напитки"
+      "group": "Напитки"
+    },
+    {
+      "description": "",
+      "emoji": "🥤",
+      "categoryId": "drinks",
+      "id": "soda",
+      "name": "Газированные напитки",
+      "basePrice": 220,
+      "group": "Напитки"
     },
     {
       "id": "water",
       "categoryId": "drinks",
-      "name": "Вода (с газом / без газа)",
-      "description": "",
+      "name": "Вода",
+      "description": "С газом / без газа · 500 мл",
       "emoji": "💧",
       "basePrice": 220,
-      "group": "Прохладительные напитки"
+      "group": "Напитки"
     },
     {
-      "id": "cola-zero",
-      "categoryId": "drinks",
-      "name": "Cola Zero",
-      "description": "",
+      "description": "300 мл",
       "emoji": "🥤",
-      "basePrice": 220,
-      "group": "Прохладительные напитки"
+      "categoryId": "drinks",
+      "id": "red-bull",
+      "name": "Red Bull",
+      "basePrice": 370,
+      "group": "Напитки",
+      "tags": [
+        "new"
+      ]
     },
     {
-      "id": "tonic-drink",
-      "categoryId": "drinks",
-      "name": "Тоник",
       "description": "",
-      "emoji": "🥤",
-      "basePrice": 220,
-      "group": "Прохладительные напитки"
+      "emoji": "🧃",
+      "categoryId": "drinks",
+      "id": "juice-assortment",
+      "name": "Сок в ассортименте",
+      "basePrice": 95,
+      "group": "Напитки",
+      "sizes": {
+        "m": 95,
+        "l": 450
+      }
     },
     {
-      "id": "tea-assam",
-      "categoryId": "drinks",
-      "name": "Чай Ассам",
-      "description": "",
-      "emoji": "🫖",
-      "basePrice": 420,
-      "group": "Чай"
+      "id": "salad-caesar-chicken",
+      "categoryId": "food",
+      "name": "Цезарь с хрустящим цыплёнком",
+      "description": "225 г",
+      "emoji": "🥗",
+      "basePrice": 430,
+      "imageUrl": "/uploads/menu/salad-caesar-chicken.jpg",
+      "group": "Салаты",
+      "tags": [
+        "hit"
+      ]
     },
     {
-      "id": "tea-sencha",
-      "categoryId": "drinks",
-      "name": "Чай Сенча",
-      "description": "",
-      "emoji": "🫖",
-      "basePrice": 420,
-      "group": "Чай"
+      "id": "salad-caesar-shrimp",
+      "categoryId": "food",
+      "name": "Цезарь с попкорном из тигровых креветок",
+      "description": "215 г",
+      "emoji": "🥗",
+      "basePrice": 690,
+      "imageUrl": "/uploads/menu/salad-caesar-shrimp.jpg",
+      "group": "Салаты"
     },
     {
-      "id": "tea-milk",
-      "categoryId": "drinks",
-      "name": "Чай молочный",
-      "description": "",
-      "emoji": "🫖",
-      "basePrice": 420,
-      "group": "Чай"
+      "id": "salad-roastbeef",
+      "categoryId": "food",
+      "name": "С ростбифом и овощами в азиатском стиле",
+      "description": "230 г",
+      "emoji": "🥗",
+      "basePrice": 590,
+      "imageUrl": "/uploads/menu/salad-roastbeef.jpg",
+      "group": "Салаты"
     },
     {
-      "id": "tea-earl-grey",
-      "categoryId": "drinks",
-      "name": "Чай Эрл Грей",
-      "description": "",
-      "emoji": "🫖",
-      "basePrice": 420,
-      "group": "Чай"
+      "id": "salad-shrimp-mango",
+      "categoryId": "food",
+      "name": "С попкорном из тигровых креветок",
+      "description": "Манго, овощи и ореховый соус · 210 г",
+      "emoji": "🥗",
+      "basePrice": 690,
+      "imageUrl": "/uploads/menu/salad-shrimp-mango.jpg",
+      "group": "Салаты"
     },
     {
-      "id": "tea-jasmine",
-      "categoryId": "drinks",
-      "name": "Чай жасмин",
-      "description": "",
-      "emoji": "🫖",
-      "basePrice": 420,
-      "group": "Чай"
+      "id": "salad-salmon",
+      "categoryId": "food",
+      "name": "Со слабосолёным лососем",
+      "description": "Овощи, сливочный сыр и гранат · 200 г",
+      "emoji": "🥗",
+      "basePrice": 690,
+      "imageUrl": "/uploads/menu/salad-salmon.jpg",
+      "group": "Салаты"
     },
     {
-      "id": "tea-tatar",
-      "categoryId": "drinks",
-      "name": "Чай татарский",
-      "description": "",
-      "emoji": "🫖",
-      "basePrice": 420,
-      "group": "Чай"
+      "id": "salad-greek",
+      "categoryId": "food",
+      "name": "Греческий",
+      "description": "С кремом из сыра Брынза в базиликовой заправке · 300 г",
+      "emoji": "🥗",
+      "basePrice": 690,
+      "imageUrl": "/uploads/menu/salad-greek.jpg",
+      "group": "Салаты"
     },
     {
-      "id": "tea-rooibos",
-      "categoryId": "drinks",
-      "name": "Чай ройбуш",
-      "description": "",
-      "emoji": "🫖",
-      "basePrice": 420,
-      "group": "Чай"
+      "id": "salad-green",
+      "categoryId": "food",
+      "name": "Зелёный",
+      "description": "В базиликовой заправке · 230 г",
+      "emoji": "🥗",
+      "basePrice": 590,
+      "imageUrl": "/uploads/menu/salad-green.jpg",
+      "group": "Салаты"
     },
     {
-      "id": "tea-altai",
-      "categoryId": "drinks",
-      "name": "Чай алтайский",
-      "description": "",
-      "emoji": "🫖",
-      "basePrice": 420,
-      "group": "Чай"
+      "id": "poke-shrimp",
+      "categoryId": "food",
+      "name": "Поке с креветкой",
+      "description": "Рис, огурец, манго, водоросли чука, бобы эдамаме, нори, соус поке · 330 г",
+      "emoji": "🥗",
+      "basePrice": 690,
+      "imageUrl": "/uploads/menu/poke-shrimp.jpg",
+      "group": "Поке"
+    },
+    {
+      "id": "poke-eel",
+      "categoryId": "food",
+      "name": "Поке с угрём",
+      "description": "Рис, огурец, манго, водоросли чука, бобы эдамаме, нори, соус поке · 330 г",
+      "emoji": "🥗",
+      "basePrice": 690,
+      "imageUrl": "https://images.pexels.com/photos/5938/pexels-photo-5938.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Поке"
+    },
+    {
+      "id": "poke-salmon",
+      "categoryId": "food",
+      "name": "Поке с лососем",
+      "description": "Рис, огурец, манго, водоросли чука, бобы эдамаме, нори, соус поке · 330 г",
+      "emoji": "🥗",
+      "basePrice": 690,
+      "imageUrl": "https://images.pexels.com/photos/1213710/pexels-photo-1213710.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Поке"
+    },
+    {
+      "id": "soup-tom-yum",
+      "categoryId": "food",
+      "name": "Том ям",
+      "description": "С морепродуктами и рисом · 390 г",
+      "emoji": "🍲",
+      "basePrice": 690,
+      "imageUrl": "/uploads/menu/soup-tom-yum.jpg",
+      "group": "Супы"
+    },
+    {
+      "id": "soup-borscht",
+      "categoryId": "food",
+      "name": "Борщ",
+      "description": "С говядиной, бородинским хлебом и сметаной · 350 г",
+      "emoji": "🍲",
+      "basePrice": 410,
+      "imageUrl": "/uploads/menu/soup-borscht.jpg",
+      "group": "Супы",
+      "tags": [
+        "hit"
+      ]
+    },
+    {
+      "id": "soup-chicken",
+      "categoryId": "food",
+      "name": "Домашний куриный бульон",
+      "description": "350 г",
+      "emoji": "🍲",
+      "basePrice": 290,
+      "imageUrl": "https://images.pexels.com/photos/691114/pexels-photo-691114.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Супы"
+    },
+    {
+      "id": "soup-mushroom",
+      "categoryId": "food",
+      "name": "Грибной крем-суп",
+      "description": "С сыром пармезан и трюфельным маслом · 350 г",
+      "emoji": "🍲",
+      "basePrice": 410,
+      "imageUrl": "https://images.pexels.com/photos/691114/pexels-photo-691114.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Супы"
+    },
+    {
+      "id": "soup-pumpkin",
+      "categoryId": "food",
+      "name": "Тыквенный крем-суп",
+      "description": "С тигровыми креветками · 350 г",
+      "emoji": "🍲",
+      "basePrice": 510,
+      "imageUrl": "/uploads/menu/soup-pumpkin.jpg",
+      "group": "Супы"
+    },
+    {
+      "id": "beef-stroganoff",
+      "categoryId": "food",
+      "name": "Бефстроганов",
+      "description": "С картофельным пюре и огуречным релишем · 420 г",
+      "emoji": "🥩",
+      "basePrice": 790,
+      "imageUrl": "/uploads/menu/beef-stroganoff.jpg",
+      "group": "Горячие блюда",
+      "tags": [
+        "hit"
+      ]
+    },
+    {
+      "id": "chicken-cutlet-puree",
+      "categoryId": "food",
+      "name": "Куриная котлета с пюре",
+      "description": "И соусом сливочный демиглас · 370 г",
+      "emoji": "🍗",
+      "basePrice": 690,
+      "imageUrl": "/uploads/menu/chicken-cutlet-puree.jpg",
+      "group": "Горячие блюда"
+    },
+    {
+      "id": "salmon-grill",
+      "categoryId": "food",
+      "name": "Стейк лосося на пару",
+      "description": "С огуречным салатом в греческом йогурте · 230 г",
+      "emoji": "🐟",
+      "basePrice": 1190,
+      "imageUrl": "/uploads/menu/salmon-grill.jpg",
+      "group": "Горячие блюда",
+      "tags": [
+        "hit"
+      ]
+    },
+    {
+      "id": "crispy-chicken-salad",
+      "categoryId": "food",
+      "name": "Хрустящий цыплёнок",
+      "description": "С овощным салатом в соусе блю-чиз · 310 г",
+      "emoji": "🍗",
+      "basePrice": 690,
+      "imageUrl": "https://images.pexels.com/photos/361184/pexels-photo-361184.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Горячие блюда"
+    },
+    {
+      "id": "burger-chicken",
+      "categoryId": "food",
+      "name": "Бургер с куриной котлетой",
+      "description": "340 г",
+      "emoji": "🍔",
+      "basePrice": 640,
+      "imageUrl": "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Горячие блюда"
+    },
+    {
+      "id": "burger-beef",
+      "categoryId": "food",
+      "name": "Бургер с котлетой из мраморной говядины",
+      "description": "340 г",
+      "emoji": "🍔",
+      "basePrice": 690,
+      "imageUrl": "/uploads/menu/burger-beef.jpg",
+      "group": "Горячие блюда",
+      "tags": [
+        "hit"
+      ]
+    },
+    {
+      "id": "pasta-chicken-mushroom",
+      "categoryId": "food",
+      "name": "С куриным филе гриль и грибами",
+      "description": "В сливочном соусе · 330 г",
+      "emoji": "🍝",
+      "basePrice": 590,
+      "imageUrl": "https://images.pexels.com/photos/2233348/pexels-photo-2233348.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Паста"
+    },
+    {
+      "id": "pasta-shrimp",
+      "categoryId": "food",
+      "name": "С тигровыми креветками",
+      "description": "В сливочно-томатном соусе · 320 г",
+      "emoji": "🍝",
+      "basePrice": 690,
+      "imageUrl": "https://images.pexels.com/photos/2233348/pexels-photo-2233348.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Паста"
+    },
+    {
+      "id": "pasta-seafood",
+      "categoryId": "food",
+      "name": "С морепродуктами",
+      "description": "В азиатском стиле · 265 г",
+      "emoji": "🍝",
+      "basePrice": 790,
+      "imageUrl": "https://images.pexels.com/photos/2233348/pexels-photo-2233348.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Паста"
+    },
+    {
+      "description": "340 г",
+      "emoji": "🍝",
+      "id": "pasta-fusilli-chicken",
+      "categoryId": "food",
+      "name": "Фузилли с курицей и горошком",
+      "basePrice": 590,
+      "group": "Паста"
+    },
+    {
+      "description": "320 г",
+      "emoji": "🍝",
+      "id": "pasta-penne-beefsteak",
+      "categoryId": "food",
+      "name": "Пенне с бифштексом",
+      "basePrice": 690,
+      "group": "Паста"
+    },
+    {
+      "id": "pasta-beef",
+      "categoryId": "food",
+      "name": "С говядиной",
+      "description": "В соусе сливочный демиглас · 300 г",
+      "emoji": "🍝",
+      "basePrice": 690,
+      "imageUrl": "/uploads/menu/pasta-beef.jpg",
+      "group": "Паста"
+    },
+    {
+      "description": "360 г",
+      "emoji": "🍝",
+      "id": "pasta-tuscan-beef",
+      "categoryId": "food",
+      "name": "Тосканская паста с говядиной",
+      "basePrice": 790,
+      "group": "Паста"
     },
     {
       "id": "shashlik-chicken-thigh",
       "categoryId": "food",
       "name": "Шашлык из куриного бедра",
-      "description": "",
+      "description": "180 г",
       "emoji": "🍖",
-      "basePrice": 480,
+      "basePrice": 530,
       "imageUrl": "/uploads/menu/shashlik-chicken-thigh.jpg",
+      "group": "Хоспер"
+    },
+    {
+      "id": "lula-chicken-cheese",
+      "categoryId": "food",
+      "name": "Люля-кебаб из курицы с сыром",
+      "description": "150 г",
+      "emoji": "🍖",
+      "basePrice": 540,
+      "imageUrl": "/uploads/menu/lula-chicken-cheese.jpg",
       "group": "Хоспер"
     },
     {
       "id": "shashlik-chicken-fillet",
       "categoryId": "food",
       "name": "Шашлык из куриного филе",
-      "description": "В горчичном маринаде",
+      "description": "В горчичном маринаде · 250 г",
       "emoji": "🍖",
-      "basePrice": 480,
+      "basePrice": 530,
+      "imageUrl": "https://images.pexels.com/photos/361184/pexels-photo-361184.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Хоспер"
+    },
+    {
+      "id": "lula-chicken",
+      "categoryId": "food",
+      "name": "Люля-кебаб из курицы",
+      "description": "150 г",
+      "emoji": "🍖",
+      "basePrice": 530,
       "imageUrl": "https://images.pexels.com/photos/361184/pexels-photo-361184.jpeg?auto=compress&cs=tinysrgb&w=600",
       "group": "Хоспер"
     },
@@ -1045,7 +1470,7 @@
       "id": "shashlik-beef",
       "categoryId": "food",
       "name": "Шашлык из говядины",
-      "description": "",
+      "description": "150 г",
       "emoji": "🍖",
       "basePrice": 990,
       "imageUrl": "/uploads/menu/shashlik-beef.jpg",
@@ -1055,40 +1480,10 @@
       ]
     },
     {
-      "id": "lula-chicken",
-      "categoryId": "food",
-      "name": "Люля-кебаб из курицы",
-      "description": "",
-      "emoji": "🍖",
-      "basePrice": 480,
-      "imageUrl": "https://images.pexels.com/photos/361184/pexels-photo-361184.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Хоспер"
-    },
-    {
-      "id": "lula-chicken-cheese",
-      "categoryId": "food",
-      "name": "Люля-кебаб из курицы с сыром",
-      "description": "",
-      "emoji": "🍖",
-      "basePrice": 490,
-      "imageUrl": "/uploads/menu/lula-chicken-cheese.jpg",
-      "group": "Хоспер"
-    },
-    {
-      "id": "lula-lamb",
-      "categoryId": "food",
-      "name": "Люля-кебаб из баранины",
-      "description": "",
-      "emoji": "🍖",
-      "basePrice": 690,
-      "imageUrl": "https://images.pexels.com/photos/353538/pexels-photo-353538.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Хоспер"
-    },
-    {
       "id": "steak-beef-tenderloin",
       "categoryId": "food",
       "name": "Стейк из говяжьей вырезки",
-      "description": "",
+      "description": "180 г",
       "emoji": "🥩",
       "basePrice": 990,
       "imageUrl": "/uploads/menu/steak-beef-tenderloin.jpg",
@@ -1098,30 +1493,30 @@
       ]
     },
     {
-      "id": "steak-butcher",
-      "categoryId": "food",
-      "name": "Стейк мясника",
-      "description": "",
-      "emoji": "🥩",
-      "basePrice": 410,
-      "imageUrl": "https://images.pexels.com/photos/361184/pexels-photo-361184.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Хоспер"
-    },
-    {
       "id": "steak-chicken",
       "categoryId": "food",
       "name": "Стейк из куриного филе",
-      "description": "",
+      "description": "210 г",
       "emoji": "🍗",
       "basePrice": 490,
       "imageUrl": "https://images.pexels.com/photos/361184/pexels-photo-361184.jpeg?auto=compress&cs=tinysrgb&w=600",
       "group": "Хоспер"
     },
     {
+      "id": "steak-butcher",
+      "categoryId": "food",
+      "name": "Стейк мясника",
+      "description": "200 г",
+      "emoji": "🥩",
+      "basePrice": 840,
+      "imageUrl": "https://images.pexels.com/photos/361184/pexels-photo-361184.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Хоспер"
+    },
+    {
       "id": "steak-salmon",
       "categoryId": "food",
-      "name": "Стейк из лосося",
-      "description": "",
+      "name": "Стейк лосося на гриле",
+      "description": "230 г",
       "emoji": "🐟",
       "basePrice": 1190,
       "imageUrl": "https://images.pexels.com/photos/248444/pexels-photo-248444.jpeg?auto=compress&cs=tinysrgb&w=600",
@@ -1134,9 +1529,9 @@
       "id": "grilled-vegetables",
       "categoryId": "food",
       "name": "Овощи гриль",
-      "description": "",
+      "description": "150 г",
       "emoji": "🥗",
-      "basePrice": 490,
+      "basePrice": 450,
       "imageUrl": "/uploads/menu/grilled-vegetables.jpg",
       "group": "Гарниры"
     },
@@ -1144,9 +1539,9 @@
       "id": "grilled-corn",
       "categoryId": "food",
       "name": "Кукуруза гриль",
-      "description": "",
+      "description": "150 г",
       "emoji": "🌽",
-      "basePrice": 270,
+      "basePrice": 290,
       "imageUrl": "https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=600",
       "group": "Гарниры"
     },
@@ -1154,7 +1549,7 @@
       "id": "fries",
       "categoryId": "food",
       "name": "Картофель фри",
-      "description": "",
+      "description": "150 г",
       "emoji": "🍟",
       "basePrice": 270,
       "imageUrl": "https://images.pexels.com/photos/2232/pexels-photo-2232.jpeg?auto=compress&cs=tinysrgb&w=600",
@@ -1167,7 +1562,7 @@
       "id": "potato-wedges",
       "categoryId": "food",
       "name": "Картофельные дольки",
-      "description": "",
+      "description": "150 г",
       "emoji": "🥔",
       "basePrice": 270,
       "imageUrl": "https://images.pexels.com/photos/2232/pexels-photo-2232.jpeg?auto=compress&cs=tinysrgb&w=600",
@@ -1177,7 +1572,7 @@
       "id": "grilled-mushrooms",
       "categoryId": "food",
       "name": "Шампиньоны на углях",
-      "description": "",
+      "description": "150 г",
       "emoji": "🍄",
       "basePrice": 330,
       "imageUrl": "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=600",
@@ -1187,21 +1582,370 @@
       "id": "mashed-potato",
       "categoryId": "food",
       "name": "Картофельное пюре с зеленью",
-      "description": "",
+      "description": "150 г",
       "emoji": "🥔",
       "basePrice": 170,
       "imageUrl": "https://images.pexels.com/photos/2233348/pexels-photo-2233348.jpeg?auto=compress&cs=tinysrgb&w=600",
       "group": "Гарниры"
     },
     {
+      "description": "150 г",
+      "emoji": "🥦",
+      "id": "steamed-vegetables",
+      "categoryId": "food",
+      "name": "Овощи на пару",
+      "basePrice": 450,
+      "group": "Гарниры"
+    },
+    {
       "id": "fresh-vegetables",
       "categoryId": "food",
       "name": "Свежие овощи",
-      "description": "",
+      "description": "150 г",
       "emoji": "🥗",
       "basePrice": 220,
       "imageUrl": "https://images.pexels.com/photos/1213710/pexels-photo-1213710.jpeg?auto=compress&cs=tinysrgb&w=600",
       "group": "Гарниры"
+    },
+    {
+      "description": "50 г",
+      "emoji": "🥣",
+      "id": "sauce-cheese",
+      "categoryId": "food",
+      "name": "Сырный",
+      "basePrice": 80,
+      "group": "Соусы"
+    },
+    {
+      "description": "50 г",
+      "emoji": "🥣",
+      "id": "sauce-bbq",
+      "categoryId": "food",
+      "name": "BBQ",
+      "basePrice": 80,
+      "group": "Соусы"
+    },
+    {
+      "description": "50 г",
+      "emoji": "🥣",
+      "id": "sauce-ketchup",
+      "categoryId": "food",
+      "name": "Кетчуп",
+      "basePrice": 80,
+      "group": "Соусы"
+    },
+    {
+      "description": "50 г",
+      "emoji": "🥣",
+      "id": "sauce-relish",
+      "categoryId": "food",
+      "name": "Огуречный релиш",
+      "basePrice": 80,
+      "group": "Соусы"
+    },
+    {
+      "description": "50 г",
+      "emoji": "🥣",
+      "id": "sauce-mustard",
+      "categoryId": "food",
+      "name": "Горчица",
+      "basePrice": 80,
+      "group": "Соусы"
+    },
+    {
+      "description": "50 г",
+      "emoji": "🥣",
+      "id": "sauce-sweet-chili",
+      "categoryId": "food",
+      "name": "Сладкий чили",
+      "basePrice": 80,
+      "group": "Соусы"
+    },
+    {
+      "description": "50 г",
+      "emoji": "🥣",
+      "id": "sauce-blue-cheese",
+      "categoryId": "food",
+      "name": "Блю-чиз",
+      "basePrice": 80,
+      "group": "Соусы"
+    },
+    {
+      "description": "50 г",
+      "emoji": "🥣",
+      "id": "sauce-pepper",
+      "categoryId": "food",
+      "name": "Перечный",
+      "basePrice": 80,
+      "group": "Соусы"
+    },
+    {
+      "description": "50 г",
+      "emoji": "🥣",
+      "id": "sauce-soy",
+      "categoryId": "food",
+      "name": "Соевый",
+      "basePrice": 80,
+      "group": "Соусы"
+    },
+    {
+      "description": "50 г",
+      "emoji": "🥣",
+      "id": "sauce-shashlik",
+      "categoryId": "food",
+      "name": "Шашлычный",
+      "basePrice": 80,
+      "group": "Соусы"
+    },
+    {
+      "description": "50 г",
+      "emoji": "🥣",
+      "id": "sauce-sriracha",
+      "categoryId": "food",
+      "name": "Шрирача",
+      "basePrice": 80,
+      "group": "Соусы"
+    },
+    {
+      "description": "50 г",
+      "emoji": "🥣",
+      "id": "sauce-spicy",
+      "categoryId": "food",
+      "name": "Спайси",
+      "basePrice": 80,
+      "group": "Соусы"
+    },
+    {
+      "id": "pizza-mushroom",
+      "categoryId": "food",
+      "name": "Грибная с курицей",
+      "description": "490 г",
+      "emoji": "🍕",
+      "basePrice": 690,
+      "imageUrl": "/uploads/menu/pizza-mushroom.jpg",
+      "group": "Пицца"
+    },
+    {
+      "id": "pizza-pepperoni",
+      "categoryId": "food",
+      "name": "Пеперони",
+      "description": "490 г",
+      "emoji": "🍕",
+      "basePrice": 690,
+      "imageUrl": "https://images.pexels.com/photos/2147491/pexels-photo-2147491.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Пицца",
+      "tags": [
+        "hit"
+      ]
+    },
+    {
+      "id": "pizza-margherita",
+      "categoryId": "food",
+      "name": "Маргарита",
+      "description": "500 г",
+      "emoji": "🍕",
+      "basePrice": 590,
+      "imageUrl": "https://images.pexels.com/photos/1146760/pexels-photo-1146760.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Пицца"
+    },
+    {
+      "id": "pizza-cheese",
+      "categoryId": "food",
+      "name": "Сырная",
+      "description": "480 г",
+      "emoji": "🍕",
+      "basePrice": 690,
+      "imageUrl": "https://images.pexels.com/photos/2147491/pexels-photo-2147491.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Пицца"
+    },
+    {
+      "id": "pizza-ham-mushroom",
+      "categoryId": "food",
+      "name": "Ветчина и грибы",
+      "description": "540 г",
+      "emoji": "🍕",
+      "basePrice": 740,
+      "imageUrl": "https://images.pexels.com/photos/2147491/pexels-photo-2147491.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Пицца"
+    },
+    {
+      "id": "pizza-shrimp-spinach",
+      "categoryId": "food",
+      "name": "С креветками и шпинатом",
+      "description": "500 г",
+      "emoji": "🍕",
+      "basePrice": 640,
+      "imageUrl": "/uploads/menu/pizza-shrimp-spinach.jpg",
+      "group": "Пицца"
+    },
+    {
+      "id": "pizza-pear-gorgonzola",
+      "categoryId": "food",
+      "name": "С грушей, сыром Горгонзола и мёдом",
+      "description": "550 г",
+      "emoji": "🍕",
+      "basePrice": 740,
+      "imageUrl": "/uploads/menu/pizza-pear-gorgonzola.jpg",
+      "group": "Пицца",
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "id": "pizza-caesar-chicken",
+      "categoryId": "food",
+      "name": "Цезарь с цыплёнком",
+      "description": "540 г",
+      "emoji": "🍕",
+      "basePrice": 690,
+      "imageUrl": "https://images.pexels.com/photos/1146760/pexels-photo-1146760.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Пицца"
+    },
+    {
+      "id": "roll-classic-cucumber",
+      "categoryId": "food",
+      "name": "С огурцом",
+      "description": "110 г",
+      "emoji": "🍣",
+      "basePrice": 330,
+      "imageUrl": "https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Классические роллы"
+    },
+    {
+      "id": "roll-classic-shrimp",
+      "categoryId": "food",
+      "name": "С креветкой",
+      "description": "110 г",
+      "emoji": "🍣",
+      "basePrice": 350,
+      "imageUrl": "https://images.pexels.com/photos/357756/pexels-photo-357756.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Классические роллы"
+    },
+    {
+      "id": "roll-classic-salmon",
+      "categoryId": "food",
+      "name": "С лососем",
+      "description": "110 г",
+      "emoji": "🍣",
+      "basePrice": 380,
+      "imageUrl": "https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Классические роллы"
+    },
+    {
+      "id": "roll-hot-salmon-mango",
+      "categoryId": "food",
+      "name": "С лососем, сливочным сыром, манго и авокадо",
+      "description": "В тайском соусе · 260 г",
+      "emoji": "🍣",
+      "basePrice": 890,
+      "imageUrl": "https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Горячие роллы"
+    },
+    {
+      "id": "roll-hot-caesar",
+      "categoryId": "food",
+      "name": "Горячий цезарь",
+      "description": "270 г",
+      "emoji": "🍣",
+      "basePrice": 690,
+      "imageUrl": "/uploads/menu/roll-hot-caesar.jpg",
+      "group": "Горячие роллы",
+      "tags": [
+        "hit"
+      ]
+    },
+    {
+      "id": "roll-hot-shrimp",
+      "categoryId": "food",
+      "name": "С тигровой креветкой, сливочным сыром и ореховым соусом",
+      "description": "230 г",
+      "emoji": "🍣",
+      "basePrice": 840,
+      "imageUrl": "/uploads/menu/roll-hot-shrimp.jpg",
+      "group": "Горячие роллы"
+    },
+    {
+      "id": "roll-hot-eel",
+      "categoryId": "food",
+      "name": "Сливочный угорь",
+      "description": "210 г",
+      "emoji": "🍣",
+      "basePrice": 720,
+      "imageUrl": "https://images.pexels.com/photos/357756/pexels-photo-357756.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Горячие роллы"
+    },
+    {
+      "id": "roll-hot-chicken-spicy",
+      "categoryId": "food",
+      "name": "С копчёным цыплёнком и соусом спайси",
+      "description": "240 г",
+      "emoji": "🍣",
+      "basePrice": 690,
+      "imageUrl": "/uploads/menu/roll-hot-chicken-spicy.jpg",
+      "group": "Горячие роллы"
+    },
+    {
+      "id": "roll-tuna-shrimp",
+      "categoryId": "food",
+      "name": "В стружке тунца с креветкой, крабом и манго",
+      "description": "240 г",
+      "emoji": "🍣",
+      "basePrice": 870,
+      "imageUrl": "/uploads/menu/roll-tuna-shrimp.jpg",
+      "group": "Фирменные роллы"
+    },
+    {
+      "id": "roll-caesar-chicken",
+      "categoryId": "food",
+      "name": "Цезарь с курицей",
+      "description": "240 г",
+      "emoji": "🍣",
+      "basePrice": 660,
+      "imageUrl": "/uploads/menu/roll-caesar-chicken.jpg",
+      "group": "Фирменные роллы"
+    },
+    {
+      "id": "roll-salmon-mango",
+      "categoryId": "food",
+      "name": "С лососем, сливочным сыром и манго",
+      "description": "В тайском соусе · 260 г",
+      "emoji": "🍣",
+      "basePrice": 890,
+      "imageUrl": "/uploads/menu/roll-salmon-mango.jpg",
+      "group": "Фирменные роллы"
+    },
+    {
+      "id": "roll-philadelphia",
+      "categoryId": "food",
+      "name": "Филадельфия",
+      "description": "310 г",
+      "emoji": "🍣",
+      "basePrice": 890,
+      "imageUrl": "https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Фирменные роллы",
+      "tags": [
+        "hit"
+      ]
+    },
+    {
+      "id": "roll-dragon",
+      "categoryId": "food",
+      "name": "Дракон",
+      "description": "280 г",
+      "emoji": "🍣",
+      "basePrice": 720,
+      "imageUrl": "https://images.pexels.com/photos/248444/pexels-photo-248444.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Фирменные роллы"
+    },
+    {
+      "id": "roll-tuna-salmon",
+      "categoryId": "food",
+      "name": "В стружке тунца с лососем",
+      "description": "240 г",
+      "emoji": "🍣",
+      "basePrice": 690,
+      "imageUrl": "https://images.pexels.com/photos/248444/pexels-photo-248444.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "group": "Фирменные роллы"
     },
     {
       "id": "bread-borodinsky",
@@ -1232,523 +1976,6 @@
       "basePrice": 149,
       "imageUrl": "https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=600",
       "group": "Хлеб"
-    },
-    {
-      "id": "pizza-pear-gorgonzola",
-      "categoryId": "food",
-      "name": "Пицца с грушей, горгондзолой и мёдом",
-      "description": "",
-      "emoji": "🍕",
-      "basePrice": 740,
-      "imageUrl": "/uploads/menu/pizza-pear-gorgonzola.jpg",
-      "group": "Пицца",
-      "tags": [
-        "new"
-      ]
-    },
-    {
-      "id": "pizza-mushroom",
-      "categoryId": "food",
-      "name": "Грибная пицца с зелёным луком",
-      "description": "",
-      "emoji": "🍕",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/pizza-mushroom.jpg",
-      "group": "Пицца"
-    },
-    {
-      "id": "pizza-pepperoni",
-      "categoryId": "food",
-      "name": "Пицца пеперони",
-      "description": "",
-      "emoji": "🍕",
-      "basePrice": 690,
-      "imageUrl": "https://images.pexels.com/photos/2147491/pexels-photo-2147491.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Пицца",
-      "tags": [
-        "hit"
-      ]
-    },
-    {
-      "id": "pizza-margherita",
-      "categoryId": "food",
-      "name": "Пицца маргарита",
-      "description": "",
-      "emoji": "🍕",
-      "basePrice": 590,
-      "imageUrl": "https://images.pexels.com/photos/1146760/pexels-photo-1146760.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Пицца"
-    },
-    {
-      "id": "pizza-shrimp-spinach",
-      "categoryId": "food",
-      "name": "Пицца с креветками и шпинатом",
-      "description": "",
-      "emoji": "🍕",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/pizza-shrimp-spinach.jpg",
-      "group": "Пицца"
-    },
-    {
-      "id": "pizza-caesar-chicken",
-      "categoryId": "food",
-      "name": "Пицца цезарь с цыплёнком",
-      "description": "",
-      "emoji": "🍕",
-      "basePrice": 690,
-      "imageUrl": "https://images.pexels.com/photos/1146760/pexels-photo-1146760.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Пицца"
-    },
-    {
-      "id": "pizza-cheese",
-      "categoryId": "food",
-      "name": "Сырная пицца",
-      "description": "",
-      "emoji": "🍕",
-      "basePrice": 690,
-      "imageUrl": "https://images.pexels.com/photos/2147491/pexels-photo-2147491.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Пицца"
-    },
-    {
-      "id": "pizza-ham-mushroom",
-      "categoryId": "food",
-      "name": "Пицца ветчина и грибы",
-      "description": "",
-      "emoji": "🍕",
-      "basePrice": 740,
-      "imageUrl": "https://images.pexels.com/photos/2147491/pexels-photo-2147491.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Пицца"
-    },
-    {
-      "id": "roll-philadelphia",
-      "categoryId": "food",
-      "name": "Филадельфия",
-      "description": "Лосось, сливочный сыр, огурец, авокадо",
-      "emoji": "🍣",
-      "basePrice": 890,
-      "imageUrl": "https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Роллы фирменные",
-      "tags": [
-        "hit"
-      ]
-    },
-    {
-      "id": "roll-dragon",
-      "categoryId": "food",
-      "name": "Дракон",
-      "description": "Угорь, огурец, краб, соус унаги, кунжут",
-      "emoji": "🍣",
-      "basePrice": 720,
-      "imageUrl": "https://images.pexels.com/photos/248444/pexels-photo-248444.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Роллы фирменные"
-    },
-    {
-      "id": "roll-tuna-salmon",
-      "categoryId": "food",
-      "name": "В стружке тунца с лососем",
-      "description": "",
-      "emoji": "🍣",
-      "basePrice": 870,
-      "imageUrl": "https://images.pexels.com/photos/248444/pexels-photo-248444.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Роллы фирменные"
-    },
-    {
-      "id": "roll-tuna-shrimp",
-      "categoryId": "food",
-      "name": "В стружке тунца с креветкой и манго",
-      "description": "",
-      "emoji": "🍣",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/roll-tuna-shrimp.jpg",
-      "group": "Роллы фирменные"
-    },
-    {
-      "id": "roll-caesar-chicken",
-      "categoryId": "food",
-      "name": "Цезарь с курицей",
-      "description": "",
-      "emoji": "🍣",
-      "basePrice": 660,
-      "imageUrl": "/uploads/menu/roll-caesar-chicken.jpg",
-      "group": "Роллы фирменные"
-    },
-    {
-      "id": "roll-salmon-mango",
-      "categoryId": "food",
-      "name": "С лососем, сыром и манго",
-      "description": "",
-      "emoji": "🍣",
-      "basePrice": 890,
-      "imageUrl": "/uploads/menu/roll-salmon-mango.jpg",
-      "group": "Роллы фирменные"
-    },
-    {
-      "id": "roll-classic-cucumber",
-      "categoryId": "food",
-      "name": "Классический с огурцом",
-      "description": "",
-      "emoji": "🍣",
-      "basePrice": 330,
-      "imageUrl": "https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Роллы фирменные"
-    },
-    {
-      "id": "roll-classic-shrimp",
-      "categoryId": "food",
-      "name": "Классический с креветкой",
-      "description": "",
-      "emoji": "🍣",
-      "basePrice": 350,
-      "imageUrl": "https://images.pexels.com/photos/357756/pexels-photo-357756.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Роллы фирменные"
-    },
-    {
-      "id": "roll-classic-salmon",
-      "categoryId": "food",
-      "name": "Классический с лососем",
-      "description": "",
-      "emoji": "🍣",
-      "basePrice": 380,
-      "imageUrl": "https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Роллы фирменные"
-    },
-    {
-      "id": "roll-hot-caesar",
-      "categoryId": "food",
-      "name": "Горячий цезарь",
-      "description": "",
-      "emoji": "🍣",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/roll-hot-caesar.jpg",
-      "group": "Горячие роллы темпура",
-      "tags": [
-        "hit"
-      ]
-    },
-    {
-      "id": "roll-hot-eel",
-      "categoryId": "food",
-      "name": "Сливочный угорь",
-      "description": "",
-      "emoji": "🍣",
-      "basePrice": 740,
-      "imageUrl": "https://images.pexels.com/photos/357756/pexels-photo-357756.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Горячие роллы темпура"
-    },
-    {
-      "id": "roll-hot-chicken-spicy",
-      "categoryId": "food",
-      "name": "С копчёным цыплёнком и соусом спайси",
-      "description": "",
-      "emoji": "🍣",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/roll-hot-chicken-spicy.jpg",
-      "group": "Горячие роллы темпура"
-    },
-    {
-      "id": "roll-hot-shrimp",
-      "categoryId": "food",
-      "name": "С креветкой и ореховым соусом",
-      "description": "",
-      "emoji": "🍣",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/roll-hot-shrimp.jpg",
-      "group": "Горячие роллы темпура"
-    },
-    {
-      "id": "roll-hot-salmon-mango",
-      "categoryId": "food",
-      "name": "С лососем, манго и авокадо",
-      "description": "",
-      "emoji": "🍣",
-      "basePrice": 890,
-      "imageUrl": "https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Горячие роллы темпура"
-    },
-    {
-      "id": "salad-caesar-chicken",
-      "categoryId": "food",
-      "name": "Цезарь с хрустящим цыплёнком",
-      "description": "",
-      "emoji": "🥗",
-      "basePrice": 410,
-      "imageUrl": "/uploads/menu/salad-caesar-chicken.jpg",
-      "group": "Салаты",
-      "tags": [
-        "hit"
-      ]
-    },
-    {
-      "id": "salad-caesar-shrimp",
-      "categoryId": "food",
-      "name": "Цезарь с креветками",
-      "description": "",
-      "emoji": "🥗",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/salad-caesar-shrimp.jpg",
-      "group": "Салаты"
-    },
-    {
-      "id": "salad-greek",
-      "categoryId": "food",
-      "name": "Греческий с кремом брынзы",
-      "description": "",
-      "emoji": "🥗",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/salad-greek.jpg",
-      "group": "Салаты"
-    },
-    {
-      "id": "salad-roastbeef",
-      "categoryId": "food",
-      "name": "С ростбифом в азиатском стиле",
-      "description": "",
-      "emoji": "🥗",
-      "basePrice": 590,
-      "imageUrl": "/uploads/menu/salad-roastbeef.jpg",
-      "group": "Салаты"
-    },
-    {
-      "id": "salad-salmon",
-      "categoryId": "food",
-      "name": "Со слабосолёным лососем",
-      "description": "",
-      "emoji": "🥗",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/salad-salmon.jpg",
-      "group": "Салаты"
-    },
-    {
-      "id": "salad-shrimp-mango",
-      "categoryId": "food",
-      "name": "С креветками, манго и ореховым соусом",
-      "description": "",
-      "emoji": "🥗",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/salad-shrimp-mango.jpg",
-      "group": "Салаты"
-    },
-    {
-      "id": "salad-green",
-      "categoryId": "food",
-      "name": "Зелёный салат в базиликовой заправке",
-      "description": "",
-      "emoji": "🥗",
-      "basePrice": 590,
-      "imageUrl": "/uploads/menu/salad-green.jpg",
-      "group": "Салаты"
-    },
-    {
-      "id": "poke-salmon",
-      "categoryId": "food",
-      "name": "Поке с лососем",
-      "description": "Рис, огурец, манго, чука, эдамаме, нори, соус поке",
-      "emoji": "🥗",
-      "basePrice": 690,
-      "imageUrl": "https://images.pexels.com/photos/1213710/pexels-photo-1213710.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Поке"
-    },
-    {
-      "id": "poke-eel",
-      "categoryId": "food",
-      "name": "Поке с угрём",
-      "description": "",
-      "emoji": "🥗",
-      "basePrice": 690,
-      "imageUrl": "https://images.pexels.com/photos/5938/pexels-photo-5938.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Поке"
-    },
-    {
-      "id": "poke-shrimp",
-      "categoryId": "food",
-      "name": "Поке с креветкой",
-      "description": "",
-      "emoji": "🥗",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/poke-shrimp.jpg",
-      "group": "Поке"
-    },
-    {
-      "id": "soup-chicken",
-      "categoryId": "food",
-      "name": "Домашний куриный бульон",
-      "description": "",
-      "emoji": "🍲",
-      "basePrice": 290,
-      "imageUrl": "https://images.pexels.com/photos/691114/pexels-photo-691114.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Супы"
-    },
-    {
-      "id": "soup-borscht",
-      "categoryId": "food",
-      "name": "Борщ с говядиной",
-      "description": "",
-      "emoji": "🍲",
-      "basePrice": 410,
-      "imageUrl": "/uploads/menu/soup-borscht.jpg",
-      "group": "Супы",
-      "tags": [
-        "hit"
-      ]
-    },
-    {
-      "id": "soup-tom-yum",
-      "categoryId": "food",
-      "name": "Том ям с морепродуктами",
-      "description": "",
-      "emoji": "🍲",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/soup-tom-yum.jpg",
-      "group": "Супы"
-    },
-    {
-      "id": "soup-mushroom",
-      "categoryId": "food",
-      "name": "Грибной крем-суп",
-      "description": "",
-      "emoji": "🍲",
-      "basePrice": 410,
-      "imageUrl": "https://images.pexels.com/photos/691114/pexels-photo-691114.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Супы"
-    },
-    {
-      "id": "soup-pumpkin",
-      "categoryId": "food",
-      "name": "Тыквенный крем-суп с креветками",
-      "description": "",
-      "emoji": "🍲",
-      "basePrice": 510,
-      "imageUrl": "/uploads/menu/soup-pumpkin.jpg",
-      "group": "Супы"
-    },
-    {
-      "id": "crispy-chicken-salad",
-      "categoryId": "food",
-      "name": "Хрустящий цыплёнок с салатом",
-      "description": "С соусом блю-чиз",
-      "emoji": "🍗",
-      "basePrice": 690,
-      "imageUrl": "https://images.pexels.com/photos/361184/pexels-photo-361184.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Вторые блюда"
-    },
-    {
-      "id": "chicken-cutlet-puree",
-      "categoryId": "food",
-      "name": "Куриная котлета с пюре",
-      "description": "",
-      "emoji": "🍗",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/chicken-cutlet-puree.jpg",
-      "group": "Вторые блюда"
-    },
-    {
-      "id": "beef-stroganoff",
-      "categoryId": "food",
-      "name": "Бефстроганов с пюре",
-      "description": "",
-      "emoji": "🥩",
-      "basePrice": 790,
-      "imageUrl": "/uploads/menu/beef-stroganoff.jpg",
-      "group": "Вторые блюда",
-      "tags": [
-        "hit"
-      ]
-    },
-    {
-      "id": "beef-rus",
-      "categoryId": "food",
-      "name": "Биф а-ля рус",
-      "description": "",
-      "emoji": "🥩",
-      "basePrice": 890,
-      "imageUrl": "https://images.pexels.com/photos/361184/pexels-photo-361184.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Вторые блюда"
-    },
-    {
-      "id": "salmon-grill",
-      "categoryId": "food",
-      "name": "Стейк лосося гриль",
-      "description": "",
-      "emoji": "🐟",
-      "basePrice": 1310,
-      "imageUrl": "/uploads/menu/salmon-grill.jpg",
-      "group": "Вторые блюда",
-      "tags": [
-        "hit"
-      ]
-    },
-    {
-      "id": "tuna-grill",
-      "categoryId": "food",
-      "name": "Стейк тунца гриль",
-      "description": "",
-      "emoji": "🐟",
-      "basePrice": 910,
-      "imageUrl": "https://images.pexels.com/photos/248444/pexels-photo-248444.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Вторые блюда"
-    },
-    {
-      "id": "burger-beef",
-      "categoryId": "food",
-      "name": "Бургер с котлетой из говядины",
-      "description": "",
-      "emoji": "🍔",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/burger-beef.jpg",
-      "group": "Вторые блюда",
-      "tags": [
-        "hit"
-      ]
-    },
-    {
-      "id": "burger-chicken",
-      "categoryId": "food",
-      "name": "Бургер с куриной котлетой",
-      "description": "",
-      "emoji": "🍔",
-      "basePrice": 640,
-      "imageUrl": "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Вторые блюда"
-    },
-    {
-      "id": "pasta-shrimp",
-      "categoryId": "food",
-      "name": "Паста с креветками",
-      "description": "В сливочно-томатном соусе",
-      "emoji": "🍝",
-      "basePrice": 690,
-      "imageUrl": "https://images.pexels.com/photos/2233348/pexels-photo-2233348.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Паста"
-    },
-    {
-      "id": "pasta-chicken-mushroom",
-      "categoryId": "food",
-      "name": "Паста с курицей и грибами",
-      "description": "",
-      "emoji": "🍝",
-      "basePrice": 590,
-      "imageUrl": "https://images.pexels.com/photos/2233348/pexels-photo-2233348.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Паста"
-    },
-    {
-      "id": "pasta-beef",
-      "categoryId": "food",
-      "name": "Паста с говядиной",
-      "description": "",
-      "emoji": "🍝",
-      "basePrice": 690,
-      "imageUrl": "/uploads/menu/pasta-beef.jpg",
-      "group": "Паста"
-    },
-    {
-      "id": "pasta-seafood",
-      "categoryId": "food",
-      "name": "Паста с морепродуктами",
-      "description": "",
-      "emoji": "🍝",
-      "basePrice": 790,
-      "imageUrl": "https://images.pexels.com/photos/2233348/pexels-photo-2233348.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Паста"
     },
     {
       "id": "honey-cake",
