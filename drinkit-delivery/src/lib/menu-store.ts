@@ -23,7 +23,7 @@ function menuFile(): string {
 }
 const APP_STATE_TABLE = "app_state";
 const MENU_STATE_KEY = "menu";
-export const CURRENT_MENU_VERSION = 15;
+export const CURRENT_MENU_VERSION = 16;
 
 /** Retired SKUs — strip even if an older persisted menu still contains them. */
 const REMOVED_PRODUCT_IDS = new Set([
@@ -41,6 +41,42 @@ const REMOVED_PRODUCT_IDS = new Set([
   "build-your-breakfast",
   "blinchiki",
   "syrniki",
+  "spanish-latte",
+  "pistachio-latte",
+  "salted-caramel-latte",
+  "raf-vanilla",
+  "raf-chak-chak",
+  "matcha-latte",
+  "strawberry-matcha",
+  "cold-brew-classic",
+  "cold-brew-orange",
+  "cold-brew-mango",
+  "cold-brew-tonic",
+  "iced-spanish-latte",
+  "iced-pistachio-latte",
+  "berry-garden",
+  "peach-jasmine-drink",
+  "cucumber-lime",
+  "smoothie-green",
+  "smoothie-tropical",
+  "smoothie-berry",
+  "tea-peach-jasmine",
+  "tea-sea-buckthorn",
+  "tea-raspberry-mint",
+  "tea-ginger-lime",
+  "tea-apple-cinnamon",
+  "fresh-grapefruit",
+  "fresh-orange-carrot",
+  "milkshake-pistachio",
+  "milkshake-chocolate",
+  "cocoa-classic",
+  "cocoa-salted-caramel",
+  "hot-chocolate",
+  "cola-zero",
+  "tonic-drink",
+  "lula-lamb",
+  "beef-rus",
+  "tuna-grill",
 ]);
 
 async function ensureStore() {
