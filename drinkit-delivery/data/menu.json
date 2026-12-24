@@ -1,5 +1,5 @@
 {
-  "menuVersion": 17,
+  "menuVersion": 18,
   "categories": [
     {
       "id": "breakfast",
@@ -42,7 +42,6 @@
       "basePrice": 590,
       "group": "Завтраки",
       "tags": [
-        "hit",
         "new"
       ]
     },
@@ -103,7 +102,6 @@
       "basePrice": 590,
       "group": "Завтраки",
       "tags": [
-        "hit",
         "new"
       ]
     },
@@ -246,10 +244,7 @@
       "description": "Салат «Цезарь с курицей» 150 г · Домашняя куриная лапша 250 г · Паста с куриным филе 210 г",
       "emoji": "🍱",
       "basePrice": 690,
-      "group": "Комбо",
-      "tags": [
-        "hit"
-      ]
+      "group": "Комбо"
     },
     {
       "id": "business-combo-2",
@@ -408,9 +403,6 @@
         "l": 280
       },
       "customizable": true,
-      "tags": [
-        "hit"
-      ],
       "imageUrl": "/hall-menu/drinks/americano.webp"
     },
     {
@@ -680,10 +672,7 @@
         "m": 300,
         "l": 350
       },
-      "customizable": true,
-      "tags": [
-        "hit"
-      ]
+      "customizable": true
     },
     {
       "id": "espresso-tonic",
@@ -713,7 +702,6 @@
         "l": 380
       },
       "tags": [
-        "hit",
         "new"
       ]
     },
@@ -1301,7 +1289,10 @@
       "emoji": "🍲",
       "basePrice": 290,
       "imageUrl": "https://images.pexels.com/photos/691114/pexels-photo-691114.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Супы"
+      "group": "Супы",
+      "tags": [
+        "hit"
+      ]
     },
     {
       "id": "soup-mushroom",
@@ -1331,10 +1322,7 @@
       "emoji": "🥩",
       "basePrice": 790,
       "imageUrl": "/uploads/menu/beef-stroganoff.jpg",
-      "group": "Горячие блюда",
-      "tags": [
-        "hit"
-      ]
+      "group": "Горячие блюда"
     },
     {
       "id": "chicken-cutlet-puree",
@@ -1354,10 +1342,7 @@
       "emoji": "🐟",
       "basePrice": 1190,
       "imageUrl": "/uploads/menu/salmon-grill.jpg",
-      "group": "Горячие блюда",
-      "tags": [
-        "hit"
-      ]
+      "group": "Горячие блюда"
     },
     {
       "id": "crispy-chicken-salad",
@@ -1516,10 +1501,7 @@
       "emoji": "🍖",
       "basePrice": 990,
       "imageUrl": "/uploads/menu/shashlik-beef.jpg",
-      "group": "Хоспер",
-      "tags": [
-        "hit"
-      ]
+      "group": "Хоспер"
     },
     {
       "id": "steak-beef-tenderloin",
@@ -1529,10 +1511,7 @@
       "emoji": "🥩",
       "basePrice": 990,
       "imageUrl": "/uploads/menu/steak-beef-tenderloin.jpg",
-      "group": "Хоспер",
-      "tags": [
-        "hit"
-      ]
+      "group": "Хоспер"
     },
     {
       "id": "steak-chicken",
@@ -1562,10 +1541,7 @@
       "emoji": "🐟",
       "basePrice": 1190,
       "imageUrl": "https://images.pexels.com/photos/248444/pexels-photo-248444.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Хоспер",
-      "tags": [
-        "hit"
-      ]
+      "group": "Хоспер"
     },
     {
       "id": "grilled-vegetables",
@@ -1814,10 +1790,7 @@
       "emoji": "🍕",
       "basePrice": 690,
       "imageUrl": "https://images.pexels.com/photos/2147491/pexels-photo-2147491.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Пицца",
-      "tags": [
-        "hit"
-      ]
+      "group": "Пицца"
     },
     {
       "id": "pizza-margherita",
@@ -1880,7 +1853,10 @@
       "emoji": "🍕",
       "basePrice": 690,
       "imageUrl": "https://images.pexels.com/photos/1146760/pexels-photo-1146760.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Пицца"
+      "group": "Пицца",
+      "tags": [
+        "hit"
+      ]
     },
     {
       "id": "roll-classic-cucumber",
@@ -1930,10 +1906,7 @@
       "emoji": "🍣",
       "basePrice": 690,
       "imageUrl": "/uploads/menu/roll-hot-caesar.jpg",
-      "group": "Горячие роллы",
-      "tags": [
-        "hit"
-      ]
+      "group": "Горячие роллы"
     },
     {
       "id": "roll-hot-shrimp",
@@ -2003,10 +1976,7 @@
       "emoji": "🍣",
       "basePrice": 890,
       "imageUrl": "https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=600",
-      "group": "Фирменные роллы",
-      "tags": [
-        "hit"
-      ]
+      "group": "Фирменные роллы"
     },
     {
       "id": "roll-dragon",
@@ -2066,10 +2036,7 @@
       "emoji": "🍰",
       "basePrice": 350,
       "imageUrl": "/uploads/menu/honey-cake.jpg",
-      "group": "Десерты",
-      "tags": [
-        "hit"
-      ]
+      "group": "Десерты"
     },
     {
       "id": "red-velvet",
@@ -2099,10 +2066,7 @@
       "emoji": "🍰",
       "basePrice": 350,
       "imageUrl": "/uploads/menu/cheesecake.jpg",
-      "group": "Десерты",
-      "tags": [
-        "hit"
-      ]
+      "group": "Десерты"
     },
     {
       "id": "vanilla-praline",
