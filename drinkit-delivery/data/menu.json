@@ -1,5 +1,5 @@
 {
-  "menuVersion": 16,
+  "menuVersion": 17,
   "categories": [
     {
       "id": "breakfast",
@@ -1007,7 +1007,10 @@
       "id": "addon-espresso",
       "name": "Эспрессо",
       "basePrice": 150,
-      "group": "Добавки"
+      "group": "Добавки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 мл",
@@ -1016,7 +1019,10 @@
       "id": "addon-syrup",
       "name": "Сироп",
       "basePrice": 50,
-      "group": "Добавки"
+      "group": "Добавки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 мл",
@@ -1025,7 +1031,10 @@
       "id": "addon-topping",
       "name": "Топпинг",
       "basePrice": 70,
-      "group": "Добавки"
+      "group": "Добавки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 мл",
@@ -1034,7 +1043,10 @@
       "id": "addon-honey",
       "name": "Мёд",
       "basePrice": 50,
-      "group": "Добавки"
+      "group": "Добавки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "10 г",
@@ -1043,7 +1055,10 @@
       "id": "addon-thyme",
       "name": "Чабрец",
       "basePrice": 30,
-      "group": "Добавки"
+      "group": "Добавки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "10 г",
@@ -1052,7 +1067,10 @@
       "id": "addon-mint",
       "name": "Мята",
       "basePrice": 30,
-      "group": "Добавки"
+      "group": "Добавки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "15 г",
@@ -1061,7 +1079,10 @@
       "id": "addon-lemon",
       "name": "Лимон",
       "basePrice": 50,
-      "group": "Добавки"
+      "group": "Добавки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "Банановое / кокосовое / миндальное · 150 мл",
@@ -1070,7 +1091,10 @@
       "id": "addon-alt-milk",
       "name": "Альтернативное молоко",
       "basePrice": 130,
-      "group": "Добавки"
+      "group": "Добавки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "150 мл",
@@ -1079,7 +1103,10 @@
       "id": "addon-lactose-free-milk",
       "name": "Безлактозное молоко",
       "basePrice": 130,
-      "group": "Добавки"
+      "group": "Добавки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "mors",
@@ -1098,7 +1125,10 @@
       "id": "soda",
       "name": "Газированные напитки",
       "basePrice": 220,
-      "group": "Напитки"
+      "group": "Напитки",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "water",
@@ -1132,7 +1162,10 @@
       "sizes": {
         "m": 95,
         "l": 450
-      }
+      },
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "salad-caesar-chicken",
@@ -1396,7 +1429,10 @@
       "categoryId": "food",
       "name": "Фузилли с курицей и горошком",
       "basePrice": 590,
-      "group": "Паста"
+      "group": "Паста",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "320 г",
@@ -1405,7 +1441,10 @@
       "categoryId": "food",
       "name": "Пенне с бифштексом",
       "basePrice": 690,
-      "group": "Паста"
+      "group": "Паста",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "pasta-beef",
@@ -1424,7 +1463,10 @@
       "categoryId": "food",
       "name": "Тосканская паста с говядиной",
       "basePrice": 790,
-      "group": "Паста"
+      "group": "Паста",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "shashlik-chicken-thigh",
@@ -1595,7 +1637,10 @@
       "categoryId": "food",
       "name": "Овощи на пару",
       "basePrice": 450,
-      "group": "Гарниры"
+      "group": "Гарниры",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "fresh-vegetables",
@@ -1614,7 +1659,10 @@
       "categoryId": "food",
       "name": "Сырный",
       "basePrice": 80,
-      "group": "Соусы"
+      "group": "Соусы",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 г",
@@ -1623,7 +1671,10 @@
       "categoryId": "food",
       "name": "BBQ",
       "basePrice": 80,
-      "group": "Соусы"
+      "group": "Соусы",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 г",
@@ -1632,7 +1683,10 @@
       "categoryId": "food",
       "name": "Кетчуп",
       "basePrice": 80,
-      "group": "Соусы"
+      "group": "Соусы",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 г",
@@ -1641,7 +1695,10 @@
       "categoryId": "food",
       "name": "Огуречный релиш",
       "basePrice": 80,
-      "group": "Соусы"
+      "group": "Соусы",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 г",
@@ -1650,7 +1707,10 @@
       "categoryId": "food",
       "name": "Горчица",
       "basePrice": 80,
-      "group": "Соусы"
+      "group": "Соусы",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 г",
@@ -1659,7 +1719,10 @@
       "categoryId": "food",
       "name": "Сладкий чили",
       "basePrice": 80,
-      "group": "Соусы"
+      "group": "Соусы",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 г",
@@ -1668,7 +1731,10 @@
       "categoryId": "food",
       "name": "Блю-чиз",
       "basePrice": 80,
-      "group": "Соусы"
+      "group": "Соусы",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 г",
@@ -1677,7 +1743,10 @@
       "categoryId": "food",
       "name": "Перечный",
       "basePrice": 80,
-      "group": "Соусы"
+      "group": "Соусы",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 г",
@@ -1686,7 +1755,10 @@
       "categoryId": "food",
       "name": "Соевый",
       "basePrice": 80,
-      "group": "Соусы"
+      "group": "Соусы",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 г",
@@ -1695,7 +1767,10 @@
       "categoryId": "food",
       "name": "Шашлычный",
       "basePrice": 80,
-      "group": "Соусы"
+      "group": "Соусы",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 г",
@@ -1704,7 +1779,10 @@
       "categoryId": "food",
       "name": "Шрирача",
       "basePrice": 80,
-      "group": "Соусы"
+      "group": "Соусы",
+      "tags": [
+        "new"
+      ]
     },
     {
       "description": "50 г",
@@ -1713,7 +1791,10 @@
       "categoryId": "food",
       "name": "Спайси",
       "basePrice": 80,
-      "group": "Соусы"
+      "group": "Соусы",
+      "tags": [
+        "new"
+      ]
     },
     {
       "id": "pizza-mushroom",
